@@ -1,0 +1,8 @@
+# 一行一个抖音链接
+# 先放 2 到 3 条测试链接
+# 示例：
+# https://www.douyin.com/video/xxxxxxxxxxxx
+https://v.douyin.com/NrpDc1BC9U0
+https://v.douyin.com/MaR__1ME4aE
+https://v.douyin.com/6OyoWaH2rSw
+https://v.douyin.com/TcodZqrENV4

@@ -1,0 +1,1187 @@
+{
+  "activity_video_type": -1,
+  "anchor_info": {
+    "content": "{}",
+    "extra": "{\"poi_id\":\"7131553829031512064\",\"poi_name\":\"李得行串串\",\"type_code\":\"050117\",\"user_count\":1946,\"item_count\":397,\"share_info\":{\"share_url\":\"https://aweme.snssdk.com/falcon/poi_mwa/poi_detail?poi_id=pos_22535660538626301\",\"share_weibo_desc\":\"李得行串串附近超多有趣的抖音视频，一起来玩，戳这里\",\"share_desc\":\"\",\"share_title\":\"李得行串串附近超多有趣的抖音视频，一起来玩，戳这里\",\"bool_persist\":0,\"share_title_myself\":\"\",\"share_title_other\":\"\",\"share_desc_info\":\"李得行串串附近超多有趣的抖音视频，一起来玩，戳这里\",\"life_share_ext\":\"{\\\"life_share_id\\\":\\\"7ba692f594524f6bb7f409de2fcacb57\\\"}\"},\"cover_hd\":{\"uri\":\"46b700013ca4797326f1\",\"url_list\":[\"https://p3-pc-sign.douyinpic.com/obj/46b700013ca4797326f1?lk3s=a634a95e\\u0026x-expires=1776308400\\u0026x-signature=%2B0T6iauT9MsmoOhH0sd4ofdeJ4E%3D\\u0026from=2788469086\",\"https://p9-pc-sign.douyinpic.com/obj/46b700013ca4797326f1?lk3s=a634a95e\\u0026x-expires=1776308400\\u0026x-signature=Z7Xojusx7Wye0bDDy%2FPxGkFP4uA%3D\\u0026from=2788469086\"],\"width\":720,\"height\":720},\"cover_large\":{\"uri\":\"46b700013ca4797326f1\",\"url_list\":[\"https://p3-pc-sign.douyinpic.com/obj/46b700013ca4797326f1?lk3s=a634a95e\\u0026x-expires=1776308400\\u0026x-signature=%2B0T6iauT9MsmoOhH0sd4ofdeJ4E%3D\\u0026from=2788469086\",\"https://p9-pc-sign.douyinpic.com/obj/46b700013ca4797326f1?lk3s=a634a95e\\u0026x-expires=1776308400\\u0026x-signature=Z7Xojusx7Wye0bDDy%2FPxGkFP4uA%3D\\u0026from=2788469086\"],\"width\":720,\"height\":720},\"cover_medium\":{\"uri\":\"46b700013ca4797326f1\",\"url_list\":[\"https://p3-pc-sign.douyinpic.com/obj/46b700013ca4797326f1?lk3s=a634a95e\\u0026x-expires=1776308400\\u0026x-signature=%2B0T6iauT9MsmoOhH0sd4ofdeJ4E%3D\\u0026from=2788469086\",\"https://p9-pc-sign.douyinpic.com/obj/46b700013ca4797326f1?lk3s=a634a95e\\u0026x-expires=1776308400\\u0026x-signature=Z7Xojusx7Wye0bDDy%2FPxGkFP4uA%3D\\u0026from=2788469086\"],\"width\":720,\"height\":720},\"cover_thumb\":{\"uri\":\"46b700013ca4797326f1\",\"url_list\":[\"https://p3-pc-sign.douyinpic.com/obj/46b700013ca4797326f1?lk3s=a634a95e\\u0026x-expires=1776308400\\u0026x-signature=%2B0T6iauT9MsmoOhH0sd4ofdeJ4E%3D\\u0026from=2788469086\",\"https://p9-pc-sign.douyinpic.com/obj/46b700013ca4797326f1?lk3s=a634a95e\\u0026x-expires=1776308400\\u0026x-signature=Z7Xojusx7Wye0bDDy%2FPxGkFP4uA%3D\\u0026from=2788469086\"],\"width\":720,\"height\":720},\"distance\":\"\",\"address_info\":{\"province\":\"四川省\",\"city\":\"成都市\",\"district\":\"双流区\",\"address\":\"葛陌路与楠园街交叉口静园路199号\",\"simple_addr\":\"葛陌路与楠园街交叉口静园路199号\",\"city_code\":\"510100\",\"country\":\"中国\",\"country_code\":\"CN\",\"ad_code_v2\":\"510116\",\"city_code_v2\":\"510100\"},\"icon_type\":12,\"collect_stat\":0,\"poi_longitude\":103.931245,\"poi_latitude\":30.595449,\"expand_type\":1,\"icon_on_map\":{\"uri\":\"9889002440fdbff2ac42\",\"url_list\":[\"https://p3-pc-sign.douyinpic.com/obj/9889002440fdbff2ac42?lk3s=a634a95e\\u0026x-expires=1776308400\\u0026x-signature=bcMEtVQdi0VxvlW%2FyvlgPq%2FR5Ck%3D\\u0026from=2788469086\",\"https://p9-pc-sign.douyinpic.com/obj/9889002440fdbff2ac42?lk3s=a634a95e\\u0026x-expires=1776308400\\u0026x-signature=MQKWek%2BZoBOkFtKMVKvAOZKwigw%3D\\u0026from=2788469086\"],\"width\":720,\"height\":720},\"icon_on_entry\":{\"uri\":\"33a2200013bb98733b01e\",\"url_list\":[\"https://p9-pc-sign.douyinpic.com/obj/33a2200013bb98733b01e?lk3s=a634a95e\\u0026x-expires=1776308400\\u0026x-signature=c%2FggYvJGazNj6pko0ql3ASZ%2BAJ4%3D\\u0026from=2788469086\",\"https://p3-pc-sign.douyinpic.com/obj/33a2200013bb98733b01e?lk3s=a634a95e\\u0026x-expires=1776308400\\u0026x-signature=tUX40AERkjteK%2FICQ%2BW8vYrQc6Y%3D\\u0026from=2788469086\"],\"width\":720,\"height\":720},\"icon_on_info\":{\"uri\":\"9b930003835ca5c3f9e1\",\"url_list\":[\"https://p3-pc-sign.douyinpic.com/obj/9b930003835ca5c3f9e1?lk3s=a634a95e\\u0026x-expires=1776308400\\u0026x-signature=trTQOd6ydp2cZ9k7t%2Bmrjxi6e2U%3D\\u0026from=2788469086\",\"https://p9-pc-sign.douyinpic.com/obj/9b930003835ca5c3f9e1?lk3s=a634a95e\\u0026x-expires=1776308400\\u0026x-signature=YZOytqHwsOdmWWOhLUmSHIIzP0o%3D\\u0026from=2788469086\"],\"width\":720,\"height\":720},\"cost\":47,\"poi_subtitle\":\"有团购优惠\",\"show_type\":1,\"poi_subtitle_type\":5,\"voucher_release_areas\":null,\"poi_frontend_type\":null,\"poi_backend_type\":{\"code\":\"010502\",\"name\":\"美食;火锅;串串香\"},\"is_admin_area\":false,\"collected_count\":\"7299\",\"view_count\":\"8007138\",\"icon_service_type_list\":null,\"ext_json\":\"{\\\"item_ext\\\":{\\\"anchor_suffix\\\":{\\\"suffix_type\\\":1,\\\"suffix_desc\\\":\\\"优惠团购\\\"},\\\"sub_type\\\":\\\"串串香\\\",\\\"anchor_info\\\":{\\\"minor_tags\\\":[{\\\"content\\\":\\\"800.7万次看过\\\",\\\"type\\\":7,\\\"style\\\":0,\\\"priority\\\":-1,\\\"ExtraJson\\\":\\\"{\\\\\\\"final_text\\\\\\\":\\\\\\\"800.7万次看过\\\\\\\",\\\\\\\"type\\\\\\\":100001,\\\\\\\"text\\\\\\\":\\\\\\\"次看过\\\\\\\",\\\\\\\"cta_text\\\\\\\":\\\\\\\"800.7万\\\\\\\"}\\\",\\\"ContentKey\\\":\\\"content1\\\",\\\"truncate_min_len\\\":6},{\\\"content\\\":\\\"双流区美食收藏榜第1名\\\",\\\"type\\\":13,\\\"style\\\":1,\\\"priority\\\":0,\\\"ExtraJson\\\":\\\"{\\\\\\\"final_text\\\\\\\":\\\\\\\"双流区美食收藏榜第1名\\\\\\\",\\\\\\\"type\\\\\\\":170002,\\\\\\\"text\\\\\\\":\\\\\\\"双流区美食收藏榜第1名\\\\\\\",\\\\\\\"city\\\\\\\":\\\\\\\"510100\\\\\\\",\\\\\\\"rank_name\\\\\\\":\\\\\\\"双流区美食收藏榜\\\\\\\",\\\\\\\"rank\\\\\\\":1}\\\",\\\"ContentKey\\\":\\\"content2\\\",\\\"background_color\\\":\\\"#80FFFFFF\\\"}],\\\"minor_tag_extend_time\\\":143,\\\"icon\\\":{\\\"uri\\\":\\\"aweme-poi/poi_loc/anchor_icon_loc.png\\\",\\\"url_list\\\":[\\\"https://p11.douyinpic.com/obj/aweme-poi/poi_loc/anchor_icon_loc.png?from=2788469086\\\",\\\"https://p3.douyinpic.com/obj/aweme-poi/poi_loc/anchor_icon_loc.png?from=2788469086\\\",\\\"https://p26.douyinpic.com/obj/aweme-poi/poi_loc/anchor_icon_loc.png?from=2788469086\\\"],\\\"url\\\":null},\\\"type_name\\\":\\\"双流区\\\",\\\"exist_relation_poi\\\":false,\\\"anchor_content_json\\\":\\\"{\\\\\\\"log_id\\\\\\\":\\\\\\\"202604141158263944055BE351B62C1AE3\\\\\\\",\\\\\\\"content1\\\\\\\":\\\\\\\"{\\\\\\\\\\\\\\\"final_text\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"800.7万次看过\\\\\\\\\\\\\\\",\\\\\\\\\\\\\\\"type\\\\\\\\\\\\\\\":100001,\\\\\\\\\\\\\\\"text\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"次看过\\\\\\\\\\\\\\\",\\\\\\\\\\\\\\\"cta_text\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"800.7万\\\\\\\\\\\\\\\"}\\\\\\\",\\\\\\\"content2\\\\\\\":\\\\\\\"{\\\\\\\\\\\\\\\"final_text\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"双流区美食收藏榜第1名\\\\\\\\\\\\\\\",\\\\\\\\\\\\\\\"type\\\\\\\\\\\\\\\":170002,\\\\\\\\\\\\\\\"text\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"双流区美食收藏榜第1名\\\\\\\\\\\\\\\",\\\\\\\\\\\\\\\"city\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"510100\\\\\\\\\\\\\\\",\\\\\\\\\\\\\\\"rank_name\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"双流区美食收藏榜\\\\\\\\\\\\\\\",\\\\\\\\\\\\\\\"rank\\\\\\\\\\\\\\\":1}\\\\\\\",\\\\\\\"poi_anchor_text_strategy\\\\\\\":\\\\\\\"0\\\\\\\",\\\\\\\"poi_anchor_text_type\\\\\\\":\\\\\\\"0\\\\\\\",\\\\\\\"poi_anchor_text_info\\\\\\\":\\\\\\\"\\\\\\\"}\\\",\\\"poi_detail_modal_view\\\":{\\\"style\\\":1,\\\"size\\\":0.75},\\\"has_mp_spu\\\":false,\\\"schema\\\":{\\\"type\\\":1,\\\"open_url\\\":\\\"aweme://poi/detail?biz_code=food\\u0026entrance_type=1\\u0026forward_params=%7B%22top_tab_module_id%22%3A101%2C%22sale_channel%22%3A%22default.poi_anchor.default%22%2C%22anchor_type%22%3A2%2C%22need_channel_price%22%3Atrue%2C%22auto_open_clue_modal%22%3A0%2C%22is_main_clue%22%3Afalse%2C%22poi_content_scene%22%3A0%2C%22backend_type_code%22%3A%22%22%2C%22poi_city_code%22%3A%22%22%2C%22biz_code%22%3A%22%22%7D\\u0026group_id=7617775803556692150\\u0026header_params=%7B%22RPC-PERSIST-LANE-C-LIFE-BIZ-CODE%22%3A%22food%22%2C%22RPC-PERSIST-LANE-C-SALE-CHANNEL%22%3A%22default.poi_anchor.default%22%7D\\u0026id=7131553829031512064\\u0026track_enter_detail=1\\u0026track_enter_detail_extra_param=%7B%22is_poi_live%22%3A%220%22%7D\\\"},\\\"log_extra\\\":{\\\"has_delivery_product\\\":\\\"0\\\",\\\"has_favourite_product_tips\\\":\\\"0\\\",\\\"has_lab_tag_id\\\":\\\"false\\\",\\\"has_service\\\":\\\"true\\\",\\\"is_ad_queue_flg\\\":\\\"0\\\",\\\"is_commerce_intention\\\":\\\"0\\\",\\\"is_live_now\\\":\\\"0\\\",\\\"is_live_tag_show\\\":\\\"0\\\",\\\"is_mul_store\\\":\\\"0\\\",\\\"is_poi_live\\\":\\\"0\\\",\\\"log_id\\\":\\\"202604141158263944055BE351B62C1AE3\\\",\\\"mul_store_rule\\\":\\\"4\\\",\\\"poi_device_same_city\\\":\\\"0\\\",\\\"poi_id\\\":\\\"7131553829031512064\\\",\\\"prefix_text\\\":\\\"双流区\\\",\\\"prefix_type\\\":\\\"1\\\",\\\"promotion_icon_category\\\":\\\"美食\\\",\\\"promotion_icon_type\\\":\\\"0\\\",\\\"recommend_log_id\\\":\\\"202604141158263944055BE351B62C1AE3\\\",\\\"sale_channel\\\":\\\"default.poi_anchor.default\\\",\\\"suffix_no_reason\\\":\\\"not_commerce_intention\\\",\\\"text_source\\\":\\\"0\\\",\\\"text_type\\\":\\\"100005,100001,170002\\\"},\\\"is_commerce_intention\\\":false,\\\"anchor_exploration_style\\\":0,\\\"biz_code\\\":\\\"food\\\",\\\"city_poi_landing_page_icon\\\":{\\\"uri\\\":\\\"aweme-poi/poi_loc/anchor_icon_loc.png\\\",\\\"url_list\\\":[\\\"https://p26-sign.douyinpic.com/obj/aweme-poi/poi_loc/anchor_icon_loc.png?lk3s=a634a95e\\u0026x-expires=1778727600\\u0026x-signature=wqUr65VQvKJFfzLa64SF%2Ba%2Fsj1A%3D\\u0026from=2788469086\\u0026se=false\\u0026biz_tag=psm_data.life.anchor\\u0026l=202604141158263944055BE351B62C1AE3\\\",\\\"https://p3-sign.douyinpic.com/obj/aweme-poi/poi_loc/anchor_icon_loc.png?lk3s=a634a95e\\u0026x-expires=1778727600\\u0026x-signature=xRUZyMdnG69T%2FETFZ8KNSYbyhjM%3D\\u0026from=2788469086\\u0026se=false\\u0026biz_tag=psm_data.life.anchor\\u0026l=202604141158263944055BE351B62C1AE3\\\",\\\"https://p5-ex-gddgtc-sign.douyinpic.com/obj/aweme-poi/poi_loc/anchor_icon_loc.png?lk3s=a634a95e\\u0026x-expires=1778727600\\u0026x-signature=OWiWdtQT3sDId6Xz4DWSofTvbqU%3D\\u0026from=2788469086\\u0026se=false\\u0026biz_tag=psm_data.life.anchor\\u0026l=202604141158263944055BE351B62C1AE3\\\"],\\\"url\\\":null},\\\"icon_light\\\":{\\\"uri\\\":\\\"aweme-poi/poi_loc/anchor_icon_loc.png\\\",\\\"url_list\\\":[\\\"https://p3-sign.douyinpic.com/obj/aweme-poi/poi_loc/anchor_icon_loc.png?lk3s=a634a95e\\u0026x-expires=1778727600\\u0026x-signature=xRUZyMdnG69T%2FETFZ8KNSYbyhjM%3D\\u0026from=2788469086\\u0026se=false\\u0026biz_tag=psm_data.life.anchor\\u0026l=202604141158263944055BE351B62C1AE3\\\",\\\"https://p11-sign.douyinpic.com/obj/aweme-poi/poi_loc/anchor_icon_loc.png?lk3s=a634a95e\\u0026x-expires=1778727600\\u0026x-signature=%2BOY9msy0YH1c%2F9aqXyG13QODQm0%3D\\u0026from=2788469086\\u0026se=false\\u0026biz_tag=psm_data.life.anchor\\u0026l=202604141158263944055BE351B62C1AE3\\\",\\\"https://p26-sign.douyinpic.com/obj/aweme-poi/poi_loc/anchor_icon_loc.png?lk3s=a634a95e\\u0026x-expires=1778727600\\u0026x-signature=wqUr65VQvKJFfzLa64SF%2Ba%2Fsj1A%3D\\u0026from=2788469086\\u0026se=false\\u0026biz_tag=psm_data.life.anchor\\u0026l=202604141158263944055BE351B62C1AE3\\\"],\\\"url\\\":null}},\\\"anchor_comment\\\":{\\\"poi_anchor\\\":{\\\"primary_tags\\\":[{\\\"content\\\":\\\"美食\\\",\\\"type\\\":23,\\\"style\\\":0,\\\"priority\\\":1,\\\"truncate_min_len\\\":6},{\\\"content\\\":\\\"李得行串串\\\",\\\"type\\\":2,\\\"style\\\":0,\\\"priority\\\":1,\\\"truncate_min_len\\\":6}],\\\"minor_tags\\\":[{\\\"content\\\":\\\"双流区\\\",\\\"type\\\":3,\\\"style\\\":0,\\\"priority\\\":0,\\\"truncate_min_len\\\":6},{\\\"content\\\":\\\"查看地址/评价\\\",\\\"type\\\":24,\\\"style\\\":0,\\\"priority\\\":1,\\\"truncate_min_len\\\":6},{\\\"content\\\":\\\"\\\",\\\"type\\\":25,\\\"style\\\":2,\\\"priority\\\":2}]},\\\"anchor_content_json\\\":\\\"{\\\\\\\"\\\\\\\":null,\\\\\\\"poi_anchor_text_strategy_comment\\\\\\\":\\\\\\\"0\\\\\\\",\\\\\\\"poi_anchor_text_type_comment\\\\\\\":\\\\\\\"0\\\\\\\",\\\\\\\"poi_anchor_text_info_comment\\\\\\\":0,\\\\\\\"log_id\\\\\\\":\\\\\\\"202604141158263944055BE351B62C1AE3\\\\\\\"}\\\",\\\"log_extra\\\":{\\\"is_commerce_intention\\\":\\\"0\\\"},\\\"schema\\\":{\\\"type\\\":1,\\\"open_url\\\":\\\"aweme://poi/detail?biz_code=food\\u0026entrance_type=2\\u0026forward_params=%7B%22top_tab_module_id%22%3A101%2C%22sale_channel%22%3A%22default.poi_anchor.default%22%2C%22anchor_type%22%3A2%2C%22need_channel_price%22%3Atrue%2C%22auto_open_clue_modal%22%3A0%2C%22is_main_clue%22%3Afalse%2C%22poi_content_scene%22%3A0%2C%22backend_type_code%22%3A%22%22%2C%22poi_city_code%22%3A%22%22%2C%22biz_code%22%3A%22%22%7D\\u0026group_id=7617775803556692150\\u0026header_params=%7B%22RPC-PERSIST-LANE-C-SALE-CHANNEL%22%3A%22default.poi_anchor.default%22%2C%22RPC-PERSIST-LANE-C-LIFE-BIZ-CODE%22%3A%22food%22%7D\\u0026id=7131553829031512064\\u0026track_enter_detail=1\\u0026track_enter_detail_extra_param=%7B%22is_poi_live%22%3A%220%22%7D\\\"},\\\"icon\\\":{\\\"uri\\\":\\\"aweme-poi/poi_loc/anchor_icon_loc.png\\\",\\\"url_list\\\":[\\\"https://p5-ex-gddgtc-sign.douyinpic.com/obj/aweme-poi/poi_loc/anchor_icon_loc.png?lk3s=a634a95e\\u0026x-expires=1778727600\\u0026x-signature=OWiWdtQT3sDId6Xz4DWSofTvbqU%3D\\u0026from=2788469086\\u0026se=false\\u0026biz_tag=psm_data.life.anchor\\u0026l=202604141158263944055BE351B62C1AE3\\\",\\\"https://p26-sign.douyinpic.com/obj/aweme-poi/poi_loc/anchor_icon_loc.png?lk3s=a634a95e\\u0026x-expires=1778727600\\u0026x-signature=wqUr65VQvKJFfzLa64SF%2Ba%2Fsj1A%3D\\u0026from=2788469086\\u0026se=false\\u0026biz_tag=psm_data.life.anchor\\u0026l=202604141158263944055BE351B62C1AE3\\\",\\\"https://p3-sign.douyinpic.com/obj/aweme-poi/poi_loc/anchor_icon_loc.png?lk3s=a634a95e\\u0026x-expires=1778727600\\u0026x-signature=xRUZyMdnG69T%2FETFZ8KNSYbyhjM%3D\\u0026from=2788469086\\u0026se=false\\u0026biz_tag=psm_data.life.anchor\\u0026l=202604141158263944055BE351B62C1AE3\\\"],\\\"url\\\":null},\\\"icon_dark\\\":{\\\"uri\\\":\\\"aweme-poi/poi_loc/anchor_icon_loc.png\\\",\\\"url_list\\\":[\\\"https://p26-sign.douyinpic.com/obj/aweme-poi/poi_loc/anchor_icon_loc.png?lk3s=a634a95e\\u0026x-expires=1778727600\\u0026x-signature=wqUr65VQvKJFfzLa64SF%2Ba%2Fsj1A%3D\\u0026from=2788469086\\u0026se=false\\u0026biz_tag=psm_data.life.anchor\\u0026l=202604141158263944055BE351B62C1AE3\\\",\\\"https://p3-sign.douyinpic.com/obj/aweme-poi/poi_loc/anchor_icon_loc.png?lk3s=a634a95e\\u0026x-expires=1778727600\\u0026x-signature=xRUZyMdnG69T%2FETFZ8KNSYbyhjM%3D\\u0026from=2788469086\\u0026se=false\\u0026biz_tag=psm_data.life.anchor\\u0026l=202604141158263944055BE351B62C1AE3\\\",\\\"https://p5-ex-gddgtc-sign.douyinpic.com/obj/aweme-poi/poi_loc/anchor_icon_loc.png?lk3s=a634a95e\\u0026x-expires=1778727600\\u0026x-signature=OWiWdtQT3sDId6Xz4DWSofTvbqU%3D\\u0026from=2788469086\\u0026se=false\\u0026biz_tag=psm_data.life.anchor\\u0026l=202604141158263944055BE351B62C1AE3\\\"],\\\"url\\\":null}},\\\"service_icon_list\\\":[{\\\"ServiceIconType\\\":40,\\\"IconUri\\\":\\\"aweme-poi/groupon-dark.png\\\",\\\"IconUrlStruct\\\":{\\\"uri\\\":\\\"aweme-poi/groupon-dark.png\\\",\\\"url_list\\\":[\\\"https://p26.douyinpic.com/obj/aweme-poi/groupon-dark.png?from=2788469086\\\",\\\"https://p11.douyinpic.com/obj/aweme-poi/groupon-dark.png?from=2788469086\\\",\\\"https://p3.douyinpic.com/obj/aweme-poi/groupon-dark.png?from=2788469086\\\"],\\\"url\\\":null}}],\\\"poi_popularity\\\":\\\"2.9w人想去\\\"},\\\"service_type_bury\\\":\\\"groupbuy\\\",\\\"product_type_bury\\\":\\\"1\\\",\\\"product_bizline_bury\\\":\\\"1\\\",\\\"distance_meters_bury\\\":-1}\\n\",\"effect_ids\":null,\"poi_detail_tags\":null,\"is_food_group_buy\":true,\"popularity\":\"2.9w人想去\",\"is_at_call_back_collect\":false,\"quality_score\":550,\"service_type_list\":[120],\"poi_ranks\":null,\"is_red_poi\":false,\"is_life_service\":true,\"fulfill_task_list\":null,\"poi_search_tags\":null,\"channel_exclusive\":null,\"Staturated_tags\":null,\"cps_commission_value_range\":null,\"cps_commission_rate_range\":null,\"poi_search_tags_v2\":null,\"life_extra\":{\"delivery_info\":{},\"is_ad_life_promote\":true,\"tag_rate_agg_info\":{\"rate_router_url\":\"aweme://poi/ugc/rate/list?scene_type=7\\u0026poi_id=7131553829031512064\",\"show_rate_grade\":0,\"show_tag_rate_tab\":0,\"tab_text\":\"门店评价 208\",\"tag_rate_type_text\":\"门店评价\",\"total_count\":208},\"visit_history\":{\"never_poi_anchor\":false}}}",
+    "icon": {
+      "height": 720,
+      "uri": "",
+      "url_key": "https://p9-pc-sign.douyinpic.com/obj/33a2200013bb98733b01e?lk3s=a634a95e&x-expires=1776308400&x-signature=c%2FggYvJGazNj6pko0ql3ASZ%2BAJ4%3D&from=2788469086",
+      "url_list": [],
+      "width": 720
+    },
+    "id": "7131553829031512064",
+    "log_extra": "{\"sale_channel\":\"default.poi_anchor.default\",\"suffix_no_reason\":\"not_commerce_intention\",\"prefix_text\":\"双流区\",\"recommend_log_id\":\"202604141158263944055BE351B62C1AE3\",\"is_poi_live\":\"0\",\"poi_device_same_city\":\"0\",\"is_commerce_intention\":\"0\",\"has_lab_tag_id\":\"false\",\"log_id\":\"202604141158263944055BE351B62C1AE3\",\"use_lab_text\":0,\"if_delay_anchor_show\":\"0\",\"poi_id\":\"7131553829031512064\",\"is_live_tag_show\":\"0\",\"if_delay_suffix_show\":\"0\",\"text_type\":\"100005,100001,170002\",\"text_source\":\"0\",\"is_mul_store\":\"0\",\"mul_store_rule\":\"4\",\"has_favourite_product_tips\":\"0\",\"is_ad_queue_flg\":\"0\",\"life_anchor_type\":\"poi\",\"poi_backend_type\":\"010502\",\"promotion_icon_category\":\"美食\",\"prefix_type\":\"1\",\"is_live_now\":\"0\",\"has_delivery_product\":\"0\",\"promotion_icon_type\":\"0\",\"life_publish_type\":\"position\",\"has_service\":\"true\"}",
+    "mp_url": "",
+    "open_url": "aweme://poi/detail?biz_code=food&entrance_type=1&forward_params=%7B%22top_tab_module_id%22%3A101%2C%22sale_channel%22%3A%22default.poi_anchor.default%22%2C%22anchor_type%22%3A2%2C%22need_channel_price%22%3Atrue%2C%22auto_open_clue_modal%22%3A0%2C%22is_main_clue%22%3Afalse%2C%22poi_content_scene%22%3A0%2C%22backend_type_code%22%3A%22%22%2C%22poi_city_code%22%3A%22%22%2C%22biz_code%22%3A%22%22%7D&group_id=7617775803556692150&header_params=%7B%22RPC-PERSIST-LANE-C-LIFE-BIZ-CODE%22%3A%22food%22%2C%22RPC-PERSIST-LANE-C-SALE-CHANNEL%22%3A%22default.poi_anchor.default%22%7D&id=7131553829031512064&track_enter_detail=1&track_enter_detail_extra_param=%7B%22is_poi_live%22%3A%220%22%7D",
+    "style_info": {
+      "default_icon": "https://p9-pc-sign.douyinpic.com/obj/33a2200013bb98733b01e?lk3s=a634a95e&x-expires=1776308400&x-signature=c%2FggYvJGazNj6pko0ql3ASZ%2BAJ4%3D&from=2788469086",
+      "extra": "{\"style\":\"{\\\"icon\\\":\\\"https://p9-pc-sign.douyinpic.com/obj/33a2200013bb98733b01e?lk3s=a634a95e\\\\u0026x-expires=1776308400\\\\u0026x-signature=c%2FggYvJGazNj6pko0ql3ASZ%2BAJ4%3D\\\\u0026from=2788469086\\\",\\\"new_icon\\\":false,\\\"title_color\\\":\\\"#E5FFFFFF\\\",\\\"tag_color\\\":\\\"#E5FFFFFF\\\",\\\"bg_color\\\":\\\"#804D4D4D\\\",\\\"height\\\":32,\\\"circular_angle\\\":4,\\\"title_size\\\":14,\\\"tag_size\\\":14,\\\"delimiter\\\":2,\\\"bold\\\":1,\\\"icon_size\\\":20,\\\"style_ab\\\":0,\\\"space_left\\\":6,\\\"space_right\\\":6,\\\"space_middle\\\":6}\"}",
+      "scene_icon": "{\"feed\":\"https://p9-pc-sign.douyinpic.com/obj/33a2200013bb98733b01e?lk3s=a634a95e&x-expires=1776308400&x-signature=c%2FggYvJGazNj6pko0ql3ASZ%2BAJ4%3D&from=2788469086\"}"
+    },
+    "title": "",
+    "title_tag": "",
+    "type": 2,
+    "web_url": ""
+  },
+  "anchors": null,
+  "authentication_token": "MS4wLjAAAAAAh9c4iIBt7Ur6YdqwPAr7-e5CT5Wb9Jj7NMbSFf9ILtkJwNwi22UzC3AXAzyytxWHZB3OMxnCP4--RgO_TcK_KAyuV8u-qtpfjML3MNCWhy7zoBjJYvC4lhQtgwseel8SQCXVcisPuonVRgJmU80V89pMW_3wyw40rDCNmOeJuNLAmW6vnPg_5BwoN19PwAcrOrspOvS3UKZWfQJQ6GA6O-y-dyJut9dMOdqFmZTGBy5XRabX6G5eAnKHyzpjZ5dm",
+  "author": {
+    "avatar_thumb": {
+      "height": 720,
+      "uri": "100x100/aweme-avatar/tos-cn-i-0813c000-ce_o8lJAhSQ2jdGzEAfgr8DveITLBA7CAtLUifsAI",
+      "url_list": [
+        "https://p3-pc.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-i-0813c000-ce_o8lJAhSQ2jdGzEAfgr8DveITLBA7CAtLUifsAI.jpeg?from=327834062"
+      ],
+      "width": 720
+    },
+    "awemehts_greet_info": "",
+    "cf_list": null,
+    "close_friend_type": 0,
+    "contacts_status": 2,
+    "contrail_list": null,
+    "cover_url": [
+      {
+        "height": 720,
+        "uri": "c8510002be9a3a61aad2",
+        "url_list": [
+          "https://p3-pc-sign.douyinpic.com/obj/c8510002be9a3a61aad2?lk3s=138a59ce&x-expires=1777345200&x-signature=GBJO7XGDKbYNIqxj8K8VY0Gu%2FSc%3D&from=327834062",
+          "https://p9-pc-sign.douyinpic.com/obj/c8510002be9a3a61aad2?lk3s=138a59ce&x-expires=1777345200&x-signature=pYsBuft6snYj5fJI9bIUKLd30p8%3D&from=327834062"
+        ],
+        "width": 720
+      }
+    ],
+    "create_time": 0,
+    "custom_verify": "",
+    "data_label_list": null,
+    "endorsement_info_list": null,
+    "enterprise_verify_reason": "",
+    "favoriting_count": 46,
+    "follow_status": 0,
+    "follower_count": 3448,
+    "follower_list_secondary_information_struct": null,
+    "follower_status": 0,
+    "following_count": 0,
+    "im_role_ids": null,
+    "is_ad_fake": false,
+    "is_blocked_v2": false,
+    "is_blocking_v2": false,
+    "is_cf": 0,
+    "live_high_value": 0,
+    "mate_add_permission": 0,
+    "max_follower_count": 0,
+    "nickname": "他们叫我 你得行",
+    "offline_info_list": null,
+    "personal_tag_list": null,
+    "prevent_download": false,
+    "risk_notice_text": "",
+    "sec_uid": "MS4wLjABAAAA8A2sqKNlDy4wwd3UzOkOE87mA3o9kWzNSMmOFOUQE7ZzqlSOW15QjB2UCLIGqTFF",
+    "secret": 0,
+    "share_info": {
+      "share_desc": "",
+      "share_desc_info": "",
+      "share_qrcode_url": {
+        "height": 720,
+        "uri": "",
+        "url_list": [],
+        "width": 720
+      },
+      "share_title": "",
+      "share_title_myself": "",
+      "share_title_other": "",
+      "share_url": "",
+      "share_weibo_desc": ""
+    },
+    "short_id": "39201798481",
+    "signature": "经营一家社区小店的小李老板\n热情又积极！！！（真实记录，不秀不演）",
+    "signature_extra": null,
+    "special_follow_status": 0,
+    "special_people_labels": null,
+    "status": 1,
+    "story25_comment": 0,
+    "story_interactive": 0,
+    "story_ttl": 0,
+    "text_extra": null,
+    "total_favorited": 58172,
+    "uid": "1751956813258000",
+    "unique_id": "39201798481",
+    "user_age": -1,
+    "user_canceled": false,
+    "user_permissions": null,
+    "verification_type": 1
+  },
+  "author_mask_tag": 0,
+  "author_user_id": 1751956813258000,
+  "aweme_control": {
+    "can_comment": true,
+    "can_forward": true,
+    "can_share": true,
+    "can_show_comment": true
+  },
+  "aweme_id": "7617775803556692150",
+  "aweme_listen_struct": {
+    "trace_info": "{\"copyright_not_speech\":\"false\",\"copyright_reason\":\"has_listen_cp_new\",\"copyright_tag_hit\":\"\",\"copyright_use_aed_default\":\"false\",\"copyright_use_tag_default\":\"false\",\"cp_ab\":\"true\",\"desc\":\"\",\"duration_over\":\"false\",\"hit_high_risk\":\"false\",\"media_type\":\"4\",\"reason\":\"hit_ab_0\",\"show\":\"false\"}"
+  },
+  "aweme_type": 0,
+  "aweme_type_tags": "",
+  "boost_status": 0,
+  "can_cache_to_local": true,
+  "caption": "赶飞机前都要吃的串串，确定不来试试嘛#李得行串串 #双流美食 #冷锅串串",
+  "cf_assets_type": 0,
+  "cf_recheck_ts": 0,
+  "challenge_position": null,
+  "chapter_list": null,
+  "collect_stat": 0,
+  "collection_corner_mark": 0,
+  "comment_gid": 7617775803556692150,
+  "comment_list": null,
+  "comment_permission_info": {
+    "can_comment": true,
+    "comment_permission_status": 0,
+    "item_detail_entry": false,
+    "press_entry": false,
+    "toast_guide": false
+  },
+  "commerce_config_data": null,
+  "component_control": {
+    "data_source_url": "/aweme/v1/web/aweme/detail/"
+  },
+  "component_info_v2": "{\"desc_lines_limit\":0,\"hide_marquee\":false}",
+  "cover_labels": null,
+  "create_scale_type": [
+    "f_h"
+  ],
+  "create_time": 1773651644,
+  "danmaku_control": {
+    "activities": [
+      {
+        "id": 1224,
+        "type": 1
+      }
+    ],
+    "danmaku_cnt": 1,
+    "enable_danmaku": true,
+    "first_danmaku_offset": 870,
+    "is_post_denied": false,
+    "last_danmaku_offset": 17889,
+    "pass_through_params": "{\"has_danmaku\":1}",
+    "post_denied_reason": "",
+    "post_privilege_level": 0,
+    "skip_danmaku": false,
+    "smart_mode_decision": 0
+  },
+  "desc": "赶飞机前都要吃的串串，确定不来试试嘛#李得行串串 #双流美食 #冷锅串串",
+  "disable_relation_bar": 0,
+  "dislike_dimension_list": null,
+  "dislike_dimension_list_v2": null,
+  "distribute_circle": {
+    "campus_block_interaction": false,
+    "distribute_type": 0,
+    "is_campus": false
+  },
+  "diversion_bar_info": [],
+  "douplus_user_type": 0,
+  "douyin_pc_video_extra_seo": "",
+  "duet_aggregate_in_music_tab": false,
+  "duration": 40055,
+  "ecom_comment_atmosphere_type": 0,
+  "enable_comment_sticker_rec": false,
+  "enable_decorated_emoji": true,
+  "ent_log_extra": {
+    "log_extra": "{\"global_log_extra\":null,\"page_log_extra\":null,\"aweme_log_extra\":{\"ce_current_group_id\":\"7617775803556692150\",\"author_id\":\"1751956813258000\"},\"extra_log_extra\":null}"
+  },
+  "entertainment_product_info": {
+    "market_info": {
+      "limit_free": {
+        "in_free": false
+      }
+    }
+  },
+  "entertainment_recommend_info": "{\"recommend_free_count\":0,\"test_info\":\"\",\"recommend_playlet_trigger_reqid\":\"\",\"recommend_playlet_trigger_cid\":\"\",\"recommend_playlet_trigger_reqid_type\":\"\",\"playlet_continue_play_config\":null,\"roi3_mode\":0,\"predict_identity\":\"\"}",
+  "entertainment_video_paid_way": {
+    "enable_use_new_ent_data": false,
+    "paid_type": 0,
+    "paid_ways": []
+  },
+  "entertainment_video_type": 3,
+  "fall_card_struct": {
+    "recommend_reason_v2": "[]"
+  },
+  "feed_comment_config": {
+    "audio_comment_permission": 1,
+    "author_audit_status": 0,
+    "common_comment_permission": 0,
+    "common_flags": "{\"api_ab\":\"0\",\"hashtag\":\"[{\\\"name\\\":\\\"冷锅串串\\\",\\\"id\\\":1596350346849284},{\\\"name\\\":\\\"李得行串串\\\",\\\"id\\\":1742741601727499},{\\\"name\\\":\\\"双流美食\\\",\\\"id\\\":1618019060601934}]\",\"item_author_nickname\":\"他们叫我 你得行\",\"local_life_video\":\"1\",\"video_labels_v2_tag1\":\"美食\",\"video_labels_v2_tag2\":\"美食展示\"}",
+    "input_config_text": "善语结善缘，恶言伤人心"
+  },
+  "flash_mob_trends": 0,
+  "follow_shoot_clip_info": {
+    "clip_from_user": 7617775717850155782,
+    "clip_video_all": 7617775717850155782
+  },
+  "friend_recommend_info": {
+    "disable_friend_recommend_guide_label": false,
+    "friend_recommend_source": 26
+  },
+  "galileo_pad_textcrop": {
+    "android_d_h_cut_ratio": [
+      1
+    ],
+    "android_d_v_cut_ratio": [
+      1
+    ],
+    "ipad_d_h_cut_ratio": [
+      1,
+      1
+    ],
+    "ipad_d_v_cut_ratio": [
+      1,
+      1
+    ],
+    "version": 1
+  },
+  "game_tag_info": {
+    "is_game": false
+  },
+  "geofencing": [],
+  "geofencing_regions": null,
+  "group_id": "7617775803556692150",
+  "guide_scene_info": {},
+  "hybrid_label": null,
+  "image_album_music_info": {
+    "begin_time": 0,
+    "end_time": 0,
+    "volume": 0
+  },
+  "image_comment": {
+    "comment_highlight_text": ""
+  },
+  "image_crop_ctrl": 0,
+  "image_infos": null,
+  "image_list": null,
+  "images": null,
+  "img_bitrate": null,
+  "impression_data": {
+    "group_id_list_a": [],
+    "group_id_list_b": [],
+    "group_id_list_c": [],
+    "group_id_list_d": [],
+    "similar_id_list_a": null,
+    "similar_id_list_b": null
+  },
+  "incentive_item_type": 0,
+  "interaction_stickers": null,
+  "is_24_story": 0,
+  "is_25_story": 0,
+  "is_ads": false,
+  "is_collects_selected": 0,
+  "is_duet_sing": false,
+  "is_from_ad_auth": false,
+  "is_image_beat": false,
+  "is_life_item": true,
+  "is_moment_history": 0,
+  "is_moment_story": 0,
+  "is_new_text_mode": 0,
+  "is_share_post": false,
+  "is_story": 0,
+  "is_subtitled": 0,
+  "is_top": 0,
+  "is_use_music": false,
+  "item_aigc_follow_shot": 1,
+  "item_title": "",
+  "item_warn_notification": {
+    "content": "",
+    "show": false,
+    "type": 0
+  },
+  "label_top_text": null,
+  "libfinsert_task_id": "",
+  "life_anchor_show_extra": {
+    "anchor_type": 2,
+    "extra": "{\"is_commerce_intention\":\"0\",\"is_new_anchor_frame\":\"0\"}",
+    "has_anchor_info": true,
+    "should_show": true
+  },
+  "long_video": null,
+  "luna_video_candidate_status": "{\"front_video_general\":false}",
+  "mark_largely_following": false,
+  "media_type": 4,
+  "music": {
+    "album": "",
+    "artist_user_infos": null,
+    "artists": [],
+    "audition_duration": 40,
+    "author": "他们叫我 你得行",
+    "author_deleted": false,
+    "author_position": null,
+    "author_status": 1,
+    "avatar_large": {
+      "height": 720,
+      "uri": "1080x1080/aweme-avatar/tos-cn-i-0813c000-ce_o8lJAhSQ2jdGzEAfgr8DveITLBA7CAtLUifsAI",
+      "url_list": [
+        "https://p3-pc.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c000-ce_o8lJAhSQ2jdGzEAfgr8DveITLBA7CAtLUifsAI.jpeg?from=327834062"
+      ],
+      "width": 720
+    },
+    "avatar_medium": {
+      "height": 720,
+      "uri": "720x720/aweme-avatar/tos-cn-i-0813c000-ce_o8lJAhSQ2jdGzEAfgr8DveITLBA7CAtLUifsAI",
+      "url_list": [
+        "https://p3-pc.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-i-0813c000-ce_o8lJAhSQ2jdGzEAfgr8DveITLBA7CAtLUifsAI.jpeg?from=327834062"
+      ],
+      "width": 720
+    },
+    "avatar_thumb": {
+      "height": 720,
+      "uri": "100x100/aweme-avatar/tos-cn-i-0813c000-ce_o8lJAhSQ2jdGzEAfgr8DveITLBA7CAtLUifsAI",
+      "url_list": [
+        "https://p3-pc.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-i-0813c000-ce_o8lJAhSQ2jdGzEAfgr8DveITLBA7CAtLUifsAI.jpeg?from=327834062"
+      ],
+      "width": 720
+    },
+    "binded_challenge_id": 0,
+    "can_background_play": true,
+    "collect_stat": 0,
+    "cover_hd": {
+      "height": 720,
+      "uri": "1080x1080/aweme-avatar/tos-cn-i-0813c000-ce_o8lJAhSQ2jdGzEAfgr8DveITLBA7CAtLUifsAI",
+      "url_list": [
+        "https://p3-pc.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c000-ce_o8lJAhSQ2jdGzEAfgr8DveITLBA7CAtLUifsAI.jpeg?from=327834062"
+      ],
+      "width": 720
+    },
+    "cover_large": {
+      "height": 720,
+      "uri": "1080x1080/aweme-avatar/tos-cn-i-0813c000-ce_o8lJAhSQ2jdGzEAfgr8DveITLBA7CAtLUifsAI",
+      "url_list": [
+        "https://p3-pc.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c000-ce_o8lJAhSQ2jdGzEAfgr8DveITLBA7CAtLUifsAI.jpeg?from=327834062"
+      ],
+      "width": 720
+    },
+    "cover_medium": {
+      "height": 720,
+      "uri": "720x720/aweme-avatar/tos-cn-i-0813c000-ce_o8lJAhSQ2jdGzEAfgr8DveITLBA7CAtLUifsAI",
+      "url_list": [
+        "https://p3-pc.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-i-0813c000-ce_o8lJAhSQ2jdGzEAfgr8DveITLBA7CAtLUifsAI.jpeg?from=327834062"
+      ],
+      "width": 720
+    },
+    "cover_thumb": {
+      "height": 720,
+      "uri": "100x100/aweme-avatar/tos-cn-i-0813c000-ce_o8lJAhSQ2jdGzEAfgr8DveITLBA7CAtLUifsAI",
+      "url_list": [
+        "https://p3-pc.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-i-0813c000-ce_o8lJAhSQ2jdGzEAfgr8DveITLBA7CAtLUifsAI.jpeg?from=327834062"
+      ],
+      "width": 720
+    },
+    "dmv_auto_show": false,
+    "dsp_status": 10,
+    "duration": 40,
+    "end_time": 0,
+    "external_song_info": [],
+    "extra": "{\"aed_singing_score\":0.19,\"aggregate_exempt_conf\":[],\"beats\":{},\"cover_colors\":null,\"diversion_music_detail_preload\":{\"author\":\"\",\"cover_medium\":null,\"diversion_code\":1,\"is_same\":false,\"luna_song_id\":7158513324886329355,\"scene\":0,\"show_head\":false,\"title\":\"\"},\"douyin_beats_info\":{},\"dsp_switch\":0,\"extract_item_id\":7617775803556692150,\"has_edited\":0,\"hotsoon_review_time\":-1,\"is_aed_music\":0,\"is_red\":0,\"is_subsidy_exp\":false,\"long_pic_video_usable\":true,\"music_display_mapping_title\":\"自由飞翔 - 凤凰传奇\",\"music_label_id\":null,\"music_tagging\":{\"AEDs\":null,\"Genres\":null,\"Instruments\":null,\"Languages\":null,\"Moods\":null,\"SingingVersions\":null,\"Themes\":null},\"review_unshelve_reason\":0,\"reviewed\":0,\"schedule_search_time\":0,\"uniqa_speech_score\":0.89,\"with_aed_model\":0}",
+    "id": 7617775717850155782,
+    "id_str": "7617775717850155782",
+    "is_audio_url_with_cookie": false,
+    "is_commerce_music": false,
+    "is_del_video": false,
+    "is_matched_metadata": false,
+    "is_original": false,
+    "is_original_sound": true,
+    "is_pgc": false,
+    "is_restricted": false,
+    "is_video_self_see": false,
+    "lyric_short_position": null,
+    "mid": "7617775717850155782",
+    "music_chart_ranks": null,
+    "music_collect_count": 0,
+    "music_cover_atmosphere_color_value": "",
+    "music_status": 1,
+    "musician_user_infos": null,
+    "mute_share": false,
+    "offline_desc": "",
+    "owner_handle": "39201798481",
+    "owner_id": "1751956813258000",
+    "owner_nickname": "他们叫我 你得行",
+    "pgc_music_type": 2,
+    "play_url": {
+      "height": 720,
+      "uri": "https://sf6-cdn-tos.douyinstatic.com/obj/ies-music/7617775801056709417.mp3",
+      "url_key": "7617775717850155782",
+      "url_list": [
+        "https://sf6-cdn-tos.douyinstatic.com/obj/ies-music/7617775801056709417.mp3",
+        "https://sf5-hl-ali-cdn-tos.douyinstatic.com/obj/ies-music/7617775801056709417.mp3"
+      ],
+      "width": 720
+    },
+    "position": null,
+    "prevent_download": false,
+    "prevent_item_download_status": 0,
+    "preview_end_time": 0,
+    "preview_start_time": 0,
+    "reason_type": 0,
+    "redirect": false,
+    "schema_url": "",
+    "search_impr": {
+      "entity_id": "7617775717850155782"
+    },
+    "sec_uid": "MS4wLjABAAAA8A2sqKNlDy4wwd3UzOkOE87mA3o9kWzNSMmOFOUQE7ZzqlSOW15QjB2UCLIGqTFF",
+    "shoot_duration": 40,
+    "show_origin_clip": false,
+    "source_platform": 23,
+    "start_time": 0,
+    "status": 1,
+    "tag_list": null,
+    "title": "@他们叫我 你得行创作的原声",
+    "unshelve_countries": null,
+    "user_count": 0,
+    "video_duration": 40
+  },
+  "nickname_position": null,
+  "origin_comment_ids": null,
+  "origin_duet_resource_uri": "",
+  "origin_text_extra": [],
+  "original": 0,
+  "original_anchor_type": 2,
+  "original_images": null,
+  "pack_usage_scene_by_req_path": "/aweme/v1/web/aweme/detail/",
+  "packed_clips": null,
+  "pc_need_login": false,
+  "personal_page_botton_diagnose_style": 0,
+  "photo_search_entrance": {
+    "ecom_type": 0
+  },
+  "position": null,
+  "preview_title": "赶飞机前都要吃的串串，确定不来试试嘛#李得行串串 #双流美食 #冷锅串串",
+  "preview_video_status": 1,
+  "product_genre_info": {
+    "material_genre_sub_type_set": [
+      4
+    ],
+    "product_genre_type": 2,
+    "special_info": {
+      "recommend_group_name": 0
+    }
+  },
+  "promotions": [],
+  "publish_plus_alienation": {
+    "alienation_type": 0
+  },
+  "rate": 12,
+  "region": "CN",
+  "relation_labels": null,
+  "risk_infos": {
+    "content": "",
+    "risk_sink": false,
+    "type": 0,
+    "vote": false,
+    "warn": false
+  },
+  "sec_item_id": "MS4wLjAAAAAA7qLWhFBgej_-wsLSht0cEVlw6RFzODHnOc1gOyBb4wY0PmzcceqJ0EwwAzKW59lh",
+  "select_anchor_expanded_content": 0,
+  "seo_info": {},
+  "series_basic_info": {},
+  "series_paid_info": {
+    "item_price": 0,
+    "series_paid_status": 0
+  },
+  "share_info": {
+    "share_desc": "在抖音，记录美好生活",
+    "share_desc_info": "#在抖音，记录美好生活#赶飞机前都要吃的串串，确定不来试试嘛#李得行串串 #双流美食 #冷锅串串",
+    "share_link_desc": "4.69 m@q.eB 01/26 icA:/ 赶飞机前都要吃的串串，确定不来试试嘛# 李得行串串 # 双流美食 # 冷锅串串  %s 复制此链接，打开Dou音搜索，直接观看视频！",
+    "share_url": "https://www.iesdouyin.com/share/video/7617775803556692150/?region=CN&mid=7617775717850155782&u_code=-1&did=MS4wLjABAAAAF37ChGGlkN1frzufMFis2Rd6ho2wrkDNVNp3tzGe1fjmu0_rMS6OJhQFI924Urac&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=g.T2wixqbMwJ7AXgaPRe6DD1_kqF05qTrwpVG0xmaGQ-&share_version=290100&ts=1776139069&from_aid=6383&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+  },
+  "share_rec_extra": "",
+  "share_url": "https://www.iesdouyin.com/share/video/7617775803556692150/?region=CN&mid=7617775717850155782&u_code=-1&did=MS4wLjABAAAAF37ChGGlkN1frzufMFis2Rd6ho2wrkDNVNp3tzGe1fjmu0_rMS6OJhQFI924Urac&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=g.T2wixqbMwJ7AXgaPRe6DD1_kqF05qTrwpVG0xmaGQ-&share_version=290100&ts=1776139069&from_aid=6383&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D",
+  "shoot_way": "direct_shoot",
+  "should_open_ad_report": false,
+  "show_follow_button": {},
+  "social_tag_list": null,
+  "statistics": {
+    "admire_count": 0,
+    "aweme_id": "7617775803556692150",
+    "collect_count": 8523,
+    "comment_count": 1681,
+    "digg_count": 37144,
+    "play_count": 0,
+    "recommend_count": 269,
+    "share_count": 26684
+  },
+  "status": {
+    "allow_friend_recommend": false,
+    "allow_friend_recommend_guide": true,
+    "allow_self_recommend_to_friend": true,
+    "allow_share": true,
+    "aweme_id": "7617775803556692150",
+    "enable_soft_delete": 0,
+    "in_reviewing": false,
+    "is_delete": false,
+    "is_prohibited": false,
+    "listen_video_status": 2,
+    "not_allow_soft_del_reason": "ab",
+    "part_see": 0,
+    "private_status": 0,
+    "review_result": {
+      "review_status": 0
+    }
+  },
+  "suggest_words": {
+    "suggest_words": [
+      {
+        "extra_info": "{\"is_life_intent\":1,\"resp_from\":\"hit_cache\"}",
+        "hint_text": "大家都在搜：",
+        "icon_url": "",
+        "scene": "comment_top_rec",
+        "words": [
+          {
+            "info": "{\"End\":0,\"Start\":0,\"ecpm_boost_tag\":false,\"log_pb\":\"\",\"qrec_for_search\":\"{}\"}",
+            "word": "李得行串串抖音团购",
+            "word_id": "7156390778159715618"
+          },
+          {
+            "info": "{\"End\":0,\"Start\":0,\"ecpm_boost_tag\":false,\"log_pb\":\"\",\"qrec_for_search\":\"{}\"}",
+            "word": "李得行串串优惠券",
+            "word_id": "7246985497229645096"
+          },
+          {
+            "info": "{\"End\":0,\"Start\":0,\"ecpm_boost_tag\":false,\"log_pb\":\"\",\"qrec_for_search\":\"{}\"}",
+            "word": "李得行手提串串",
+            "word_id": "7137629281341445411"
+          },
+          {
+            "info": "{\"End\":0,\"Start\":0,\"ecpm_boost_tag\":false,\"log_pb\":\"\",\"qrec_for_search\":\"{}\"}",
+            "word": "李得行串串营业时间",
+            "word_id": "7514620796938605884"
+          },
+          {
+            "info": "{\"End\":0,\"Start\":0,\"ecpm_boost_tag\":false,\"log_pb\":\"\",\"qrec_for_search\":\"{}\"}",
+            "word": "食尚冷锅串串",
+            "word_id": "6873454376683345160"
+          },
+          {
+            "info": "{\"End\":0,\"Start\":0,\"ecpm_boost_tag\":false,\"log_pb\":\"\",\"qrec_for_search\":\"{}\"}",
+            "word": "李得行同款串串",
+            "word_id": "7616548931220575507"
+          },
+          {
+            "info": "{\"End\":0,\"Start\":0,\"ecpm_boost_tag\":false,\"log_pb\":\"\",\"qrec_for_search\":\"{}\"}",
+            "word": "李得行串串菜品",
+            "word_id": "7464196819348116786"
+          },
+          {
+            "info": "{\"End\":0,\"Start\":0,\"ecpm_boost_tag\":false,\"log_pb\":\"\",\"qrec_for_search\":\"{}\"}",
+            "word": "李得行串串服务",
+            "word_id": "7464196862724035878"
+          },
+          {
+            "info": "{\"End\":0,\"Start\":0,\"ecpm_boost_tag\":false,\"log_pb\":\"\",\"qrec_for_search\":\"{}\"}",
+            "word": "李得行串串价格",
+            "word_id": "7499316967799706906"
+          },
+          {
+            "info": "{\"End\":0,\"Start\":0,\"ecpm_boost_tag\":false,\"log_pb\":\"\",\"qrec_for_search\":\"{}\"}",
+            "word": "李得行串串地址",
+            "word_id": "7450440618348844339"
+          }
+        ]
+      }
+    ]
+  },
+  "text_extra": [
+    {
+      "caption_end": 24,
+      "caption_start": 18,
+      "end": 24,
+      "hashtag_id": "1742741601727499",
+      "hashtag_name": "李得行串串",
+      "is_commerce": false,
+      "start": 18,
+      "type": 1
+    },
+    {
+      "caption_end": 30,
+      "caption_start": 25,
+      "end": 30,
+      "hashtag_id": "1618019060601934",
+      "hashtag_name": "双流美食",
+      "is_commerce": false,
+      "start": 25,
+      "type": 1
+    },
+    {
+      "caption_end": 36,
+      "caption_start": 31,
+      "end": 36,
+      "hashtag_id": "1596350346849284",
+      "hashtag_name": "冷锅串串",
+      "is_commerce": false,
+      "start": 31,
+      "type": 1
+    }
+  ],
+  "trends_event_track": "{}",
+  "uniqid_position": null,
+  "user_digged": 0,
+  "user_recommend_status": 1,
+  "video": {
+    "audio": {},
+    "big_thumbs": [
+      {
+        "duration": 40.033333,
+        "fext": "jpg",
+        "img_num": 40,
+        "img_url": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/osDATYDLQFAUQLBtkGECexAoAi8gf9t3pks2g3~tplv-noop.image?cquery=100o_100w_100B_100x_100z&dy_q=1776139106&l=202604141158263944055BE351B62C1AE3&x-expires=1776149946&x-signature=WzJ2u3J19Nvs%2FrKDK%2Fc03Qcmrf8%3D",
+        "img_urls": [
+          "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/osDATYDLQFAUQLBtkGECexAoAi8gf9t3pks2g3~tplv-noop.image?cquery=100o_100w_100B_100x_100z&dy_q=1776139106&l=202604141158263944055BE351B62C1AE3&x-expires=1776149946&x-signature=WzJ2u3J19Nvs%2FrKDK%2Fc03Qcmrf8%3D",
+          "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/osvA3kiA9QDAYCvfilQEktDpLekFEAL8BgAUjt~tplv-noop.image?cquery=100B_100x_100z_100o_100w&dy_q=1776139106&l=202604141158263944055BE351B62C1AE3&x-expires=1776149946&x-signature=jaa5qxmx59%2FUinBXpJ6Q8KGiGSU%3D"
+        ],
+        "img_x_len": 5,
+        "img_x_size": 136,
+        "img_y_len": 5,
+        "img_y_size": 240,
+        "interval": 1,
+        "uri": "tos-cn-p-0015/osDATYDLQFAUQLBtkGECexAoAi8gf9t3pks2g3",
+        "uris": [
+          "tos-cn-p-0015/osDATYDLQFAUQLBtkGECexAoAi8gf9t3pks2g3",
+          "tos-cn-p-0015/osvA3kiA9QDAYCvfilQEktDpLekFEAL8BgAUjt"
+        ]
+      }
+    ],
+    "bit_rate": [
+      {
+        "FPS": 30,
+        "HDR_bit": "",
+        "HDR_type": "",
+        "bit_rate": 2291725,
+        "format": "mp4",
+        "gear_name": "normal_1080_0",
+        "is_bytevc1": 0,
+        "is_h265": 0,
+        "play_addr": {
+          "data_size": 11474385,
+          "file_cs": "c:0-34345-4cd7|d:0-5737191-7ac2,5737192-11474384-5c98|a:v0200fg10000d6rsa2vog65h0siq0rp0",
+          "file_hash": "5b0aefcfdf71cac2dbe6662709724348",
+          "height": 1920,
+          "uri": "v0200fg10000d6rsa2vog65h0siq0rp0",
+          "url_key": "v0200fg10000d6rsa2vog65h0siq0rp0_h264_1080p_2291725",
+          "url_list": [
+            "https://v26-web.douyinvod.com/7d6ea08aa9d71575d270ca9a0b687d98/69dde5ba/video/tos/cn/tos-cn-ve-15/okiKyKBptAUgAbFQixyeW98BCq3fERW8ABygIB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2238&bt=2238&cs=0&ds=4&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=Zjs7OWc8aWVnZGc5NWc3NkBpM3V0dms5cjV2OTMzNGkzM0AzMDMvMDM0NWIxNWIvL181YSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100B_100x_100z_100o_100w&dy_q=1776139106&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202604141158263944055BE351B62C1AE3",
+            "https://v11-weba.douyinvod.com/8363954decc09fda915351a586dd2dc7/69dde5ba/video/tos/cn/tos-cn-ve-15/okiKyKBptAUgAbFQixyeW98BCq3fERW8ABygIB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2238&bt=2238&cs=0&ds=4&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=Zjs7OWc8aWVnZGc5NWc3NkBpM3V0dms5cjV2OTMzNGkzM0AzMDMvMDM0NWIxNWIvL181YSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100w_100B_100x_100z_100o&dy_q=1776139106&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202604141158263944055BE351B62C1AE3",
+            "https://www.douyin.com/aweme/v1/play/?video_id=v0200fg10000d6rsa2vog65h0siq0rp0&line=0&file_id=83b42d22e68d4aed8b7f693d2668386c&sign=5b0aefcfdf71cac2dbe6662709724348&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+          ],
+          "width": 1080
+        },
+        "quality_type": 1,
+        "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 308688}, {\\\"time\\\": 2, \\\"offset\\\": 548963}, {\\\"time\\\": 3, \\\"offset\\\": 798835}, {\\\"time\\\": 4, \\\"offset\\\": 1028886}, {\\\"time\\\": 5, \\\"offset\\\": 1269108}, {\\\"time\\\": 10, \\\"offset\\\": 2428792}]\",\"format\":\"mp4\",\"definition\":\"1080p\",\"quality\":\"normal\",\"file_id\":\"83b42d22e68d4aed8b7f693d2668386c\",\"applog_map\":{\"feature_id\":\"37f92ebd2877ae8e7eba995d406c5150\"},\"audio_channels\":\"2.0\",\"audio_sample_rate\":\"44100\",\"audio_metrics\":null,\"audio_score\":null}"
+      },
+      {
+        "FPS": 30,
+        "HDR_bit": "",
+        "HDR_type": "",
+        "bit_rate": 1793311,
+        "format": "mp4",
+        "gear_name": "normal_540_0",
+        "is_bytevc1": 0,
+        "is_h265": 0,
+        "play_addr": {
+          "data_size": 8978885,
+          "file_cs": "c:0-44585-3c92|d:0-4489441-3810,4489442-8978884-44c1|a:v0200fg10000d6rsa2vog65h0siq0rp0",
+          "file_hash": "d5530122ae492adb4106e07c0d73dd3e",
+          "height": 1024,
+          "uri": "v0200fg10000d6rsa2vog65h0siq0rp0",
+          "url_key": "v0200fg10000d6rsa2vog65h0siq0rp0_h264_540p_1793311",
+          "url_list": [
+            "https://v26-web.douyinvod.com/583908345a943a142260fa36873ada62/69dde5ba/video/tos/cn/tos-cn-ve-15/ogBpcRKWIAkxQ9s2gIiytKCBFfybgreiAABC4E/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1751&bt=1751&cs=0&ds=6&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=Mzs7Z2Q6ZzZmO2Y0OjgzNkBpM3V0dms5cjV2OTMzNGkzM0BjXjA0YTExXy0xLy4yMzQ1YSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100x_100z_100o_100w_100B&dy_q=1776139106&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=202604141158263944055BE351B62C1AE3",
+            "https://v11-weba.douyinvod.com/005594870678010ce5c4ea441c585f2a/69dde5ba/video/tos/cn/tos-cn-ve-15/ogBpcRKWIAkxQ9s2gIiytKCBFfybgreiAABC4E/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1751&bt=1751&cs=0&ds=6&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=Mzs7Z2Q6ZzZmO2Y0OjgzNkBpM3V0dms5cjV2OTMzNGkzM0BjXjA0YTExXy0xLy4yMzQ1YSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100w_100B_100x_100z_100o&dy_q=1776139106&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=202604141158263944055BE351B62C1AE3",
+            "https://www.douyin.com/aweme/v1/play/?video_id=v0200fg10000d6rsa2vog65h0siq0rp0&line=0&file_id=83706557112c480cb34d47da7d38a8f0&sign=d5530122ae492adb4106e07c0d73dd3e&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+          ],
+          "width": 576
+        },
+        "quality_type": 20,
+        "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 272031}, {\\\"time\\\": 2, \\\"offset\\\": 459769}, {\\\"time\\\": 3, \\\"offset\\\": 664381}, {\\\"time\\\": 4, \\\"offset\\\": 843121}, {\\\"time\\\": 5, \\\"offset\\\": 1033407}, {\\\"time\\\": 10, \\\"offset\\\": 1950511}]\",\"format\":\"mp4\",\"definition\":\"540p\",\"quality\":\"normal\",\"file_id\":\"83706557112c480cb34d47da7d38a8f0\",\"applog_map\":{\"feature_id\":\"f0150a16a324336cda5d6dd0b69ed299\"},\"audio_channels\":\"2.0\",\"audio_sample_rate\":\"44100\",\"audio_metrics\":null,\"audio_score\":null}"
+      },
+      {
+        "FPS": 30,
+        "HDR_bit": "",
+        "HDR_type": "",
+        "bit_rate": 1682720,
+        "format": "mp4",
+        "gear_name": "normal_720_0",
+        "is_bytevc1": 0,
+        "is_h265": 0,
+        "play_addr": {
+          "data_size": 8425172,
+          "file_cs": "c:0-44848-e835|d:0-4212585-1919,4212586-8425171-ec49|a:v0200fg10000d6rsa2vog65h0siq0rp0",
+          "file_hash": "8dc085cd56e65d231d34bf3ec56dbe2b",
+          "height": 1280,
+          "uri": "v0200fg10000d6rsa2vog65h0siq0rp0",
+          "url_key": "v0200fg10000d6rsa2vog65h0siq0rp0_h264_720p_1682720",
+          "url_list": [
+            "https://v26-web.douyinvod.com/50a9d1b5be1666894c986f1ad1957d2c/69dde5ba/video/tos/cn/tos-cn-ve-15/o8xWC3KieFIbtItpABQE9xyiYfOzSdACAByBgg/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1643&bt=1643&cs=0&ds=3&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=aTZkaTw8OTY1ODtoZmVoaUBpM3V0dms5cjV2OTMzNGkzM0AtL2JiNWBiXl8xLS1fMGJiYSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100o_100w_100B_100x_100z&dy_q=1776139106&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=202604141158263944055BE351B62C1AE3",
+            "https://v11-weba.douyinvod.com/f48c5e81be60f92b5042d0c05e42abc8/69dde5ba/video/tos/cn/tos-cn-ve-15/o8xWC3KieFIbtItpABQE9xyiYfOzSdACAByBgg/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1643&bt=1643&cs=0&ds=3&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=aTZkaTw8OTY1ODtoZmVoaUBpM3V0dms5cjV2OTMzNGkzM0AtL2JiNWBiXl8xLS1fMGJiYSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100w_100B_100x_100z_100o&dy_q=1776139106&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=202604141158263944055BE351B62C1AE3",
+            "https://www.douyin.com/aweme/v1/play/?video_id=v0200fg10000d6rsa2vog65h0siq0rp0&line=0&file_id=efee3bbc0e0845b2a3e6c989efea230f&sign=8dc085cd56e65d231d34bf3ec56dbe2b&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+          ],
+          "width": 720
+        },
+        "quality_type": 10,
+        "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 221993}, {\\\"time\\\": 2, \\\"offset\\\": 413052}, {\\\"time\\\": 3, \\\"offset\\\": 596058}, {\\\"time\\\": 4, \\\"offset\\\": 765343}, {\\\"time\\\": 5, \\\"offset\\\": 963161}, {\\\"time\\\": 10, \\\"offset\\\": 1826687}]\",\"format\":\"mp4\",\"definition\":\"720p\",\"quality\":\"normal\",\"file_id\":\"efee3bbc0e0845b2a3e6c989efea230f\",\"applog_map\":{\"feature_id\":\"f5241e7604dff1d9d6c943fd20bd51a2\"},\"audio_channels\":\"2.0\",\"audio_sample_rate\":\"44100\",\"audio_metrics\":null,\"audio_score\":null}"
+      },
+      {
+        "FPS": 30,
+        "HDR_bit": "",
+        "HDR_type": "",
+        "bit_rate": 1556894,
+        "format": "mp4",
+        "gear_name": "low_720_0",
+        "is_bytevc1": 0,
+        "is_h265": 0,
+        "play_addr": {
+          "data_size": 7795177,
+          "file_cs": "c:0-34359-0c02|d:0-3897587-db40,3897588-7795176-c7a4|a:v0200fg10000d6rsa2vog65h0siq0rp0",
+          "file_hash": "bd115fe1455a31fb352cd8b9583b5911",
+          "height": 1280,
+          "uri": "v0200fg10000d6rsa2vog65h0siq0rp0",
+          "url_key": "v0200fg10000d6rsa2vog65h0siq0rp0_h264_720p_1556894",
+          "url_list": [
+            "https://v26-web.douyinvod.com/1997329e5ebc12ab063a5586b1453e5d/69dde5ba/video/tos/cn/tos-cn-ve-15/owepB4PHiFKigyFAxgjItyBb9KyWBAQxAfzEbC/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1520&bt=1520&cs=0&ds=3&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=1&rc=M2c4NDk5ZTlkMzdmPDk6OUBpM3V0dms5cjV2OTMzNGkzM0A0NDZjNjRjXjMxYjNgX19jYSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100z_100o_100w_100B_100x&dy_q=1776139106&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202604141158263944055BE351B62C1AE3",
+            "https://v11-weba.douyinvod.com/948666fec79247fcee26465ec5f18bde/69dde5ba/video/tos/cn/tos-cn-ve-15/owepB4PHiFKigyFAxgjItyBb9KyWBAQxAfzEbC/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1520&bt=1520&cs=0&ds=3&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=1&rc=M2c4NDk5ZTlkMzdmPDk6OUBpM3V0dms5cjV2OTMzNGkzM0A0NDZjNjRjXjMxYjNgX19jYSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100o_100w_100B_100x_100z&dy_q=1776139106&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202604141158263944055BE351B62C1AE3",
+            "https://www.douyin.com/aweme/v1/play/?video_id=v0200fg10000d6rsa2vog65h0siq0rp0&line=0&file_id=f6b7b6c96ce4406aa6fb7696f1957d70&sign=bd115fe1455a31fb352cd8b9583b5911&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+          ],
+          "width": 720
+        },
+        "quality_type": 211,
+        "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 218103}, {\\\"time\\\": 2, \\\"offset\\\": 377625}, {\\\"time\\\": 3, \\\"offset\\\": 547139}, {\\\"time\\\": 4, \\\"offset\\\": 704230}, {\\\"time\\\": 5, \\\"offset\\\": 870898}, {\\\"time\\\": 10, \\\"offset\\\": 1682628}]\",\"format\":\"mp4\",\"definition\":\"720p\",\"quality\":\"low\",\"file_id\":\"f6b7b6c96ce4406aa6fb7696f1957d70\",\"applog_map\":{\"feature_id\":\"37f92ebd2877ae8e7eba995d406c5150\"},\"audio_channels\":\"2.0\",\"audio_sample_rate\":\"44100\",\"audio_metrics\":null,\"audio_score\":null}"
+      },
+      {
+        "FPS": 30,
+        "HDR_bit": "",
+        "HDR_type": "",
+        "bit_rate": 1433815,
+        "format": "mp4",
+        "gear_name": "low_540_0",
+        "is_bytevc1": 0,
+        "is_h265": 0,
+        "play_addr": {
+          "data_size": 7178935,
+          "file_cs": "c:0-34359-b197|d:0-3589466-d23f,3589467-7178934-bff2|a:v0200fg10000d6rsa2vog65h0siq0rp0",
+          "file_hash": "8087b64eeec5a4dbd70acc2a128c4cf6",
+          "height": 1024,
+          "uri": "v0200fg10000d6rsa2vog65h0siq0rp0",
+          "url_key": "v0200fg10000d6rsa2vog65h0siq0rp0_h264_540p_1433815",
+          "url_list": [
+            "https://v26-web.douyinvod.com/76661a6b96a0bbf2b650a3042fda644d/69dde5ba/video/tos/cn/tos-cn-ve-15/o0fptA9VAfDttwrEdMFULQsNAkNkIgBi83gCDA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1400&bt=1400&cs=0&ds=6&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=1&rc=OTw7NjNmMztoPDU3OjY0aUBpM3V0dms5cjV2OTMzNGkzM0BhMV8uNmAuXzMxX18tLTRfYSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100w_100B_100x_100z_100o&dy_q=1776139106&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202604141158263944055BE351B62C1AE3",
+            "https://v11-weba.douyinvod.com/1019485e575e08aa3e77b73a9b9be8ee/69dde5ba/video/tos/cn/tos-cn-ve-15/o0fptA9VAfDttwrEdMFULQsNAkNkIgBi83gCDA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1400&bt=1400&cs=0&ds=6&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=1&rc=OTw7NjNmMztoPDU3OjY0aUBpM3V0dms5cjV2OTMzNGkzM0BhMV8uNmAuXzMxX18tLTRfYSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100z_100o_100w_100B_100x&dy_q=1776139106&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202604141158263944055BE351B62C1AE3",
+            "https://www.douyin.com/aweme/v1/play/?video_id=v0200fg10000d6rsa2vog65h0siq0rp0&line=0&file_id=bf710307b4b2496eb810cc9013b849d6&sign=8087b64eeec5a4dbd70acc2a128c4cf6&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+          ],
+          "width": 576
+        },
+        "quality_type": 292,
+        "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 189852}, {\\\"time\\\": 2, \\\"offset\\\": 347448}, {\\\"time\\\": 3, \\\"offset\\\": 512096}, {\\\"time\\\": 4, \\\"offset\\\": 646155}, {\\\"time\\\": 5, \\\"offset\\\": 800755}, {\\\"time\\\": 10, \\\"offset\\\": 1552733}]\",\"format\":\"mp4\",\"definition\":\"540p\",\"quality\":\"low\",\"file_id\":\"bf710307b4b2496eb810cc9013b849d6\",\"applog_map\":{\"feature_id\":\"37f92ebd2877ae8e7eba995d406c5150\"},\"audio_channels\":\"2.0\",\"audio_sample_rate\":\"44100\",\"audio_metrics\":null,\"audio_score\":null}"
+      },
+      {
+        "FPS": 30,
+        "HDR_bit": "",
+        "HDR_type": "",
+        "bit_rate": 1226971,
+        "format": "mp4",
+        "gear_name": "lower_540_0",
+        "is_bytevc1": 0,
+        "is_h265": 0,
+        "play_addr": {
+          "data_size": 6143294,
+          "file_cs": "c:0-34051-a3b9|d:0-3071646-5639,3071647-6143293-090a|a:v0200fg10000d6rsa2vog65h0siq0rp0",
+          "file_hash": "bbb938dc9595cfae7e6f96c55dda52d6",
+          "height": 1024,
+          "uri": "v0200fg10000d6rsa2vog65h0siq0rp0",
+          "url_key": "v0200fg10000d6rsa2vog65h0siq0rp0_h264_540p_1226971",
+          "url_list": [
+            "https://v26-web.douyinvod.com/5f2f4de1d7991b5453fd542591cecd95/69dde5ba/video/tos/cn/tos-cn-ve-15/owQ9E9Bpnt4KUFAYikeDcggAC3AfALDttILkE8/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1198&bt=1198&cs=0&ds=6&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=4&rc=M2RlOjQ7OmU0ZzZkaTpnN0BpM3V0dms5cjV2OTMzNGkzM0BiX2MyXzMzXmAxMC4uLTBhYSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100z_100o_100w_100B_100x&dy_q=1776139106&feature_id=eb29b1b3aca69db49524c333df8caaf7&l=202604141158263944055BE351B62C1AE3",
+            "https://v11-weba.douyinvod.com/2db18a7a3482c48d0b9cfe581518a036/69dde5ba/video/tos/cn/tos-cn-ve-15/owQ9E9Bpnt4KUFAYikeDcggAC3AfALDttILkE8/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1198&bt=1198&cs=0&ds=6&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=4&rc=M2RlOjQ7OmU0ZzZkaTpnN0BpM3V0dms5cjV2OTMzNGkzM0BiX2MyXzMzXmAxMC4uLTBhYSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100B_100x_100z_100o_100w&dy_q=1776139106&feature_id=eb29b1b3aca69db49524c333df8caaf7&l=202604141158263944055BE351B62C1AE3",
+            "https://www.douyin.com/aweme/v1/play/?video_id=v0200fg10000d6rsa2vog65h0siq0rp0&line=0&file_id=d43d071f1a334dc1ab6768b157fbbae0&sign=bbb938dc9595cfae7e6f96c55dda52d6&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+          ],
+          "width": 576
+        },
+        "quality_type": 224,
+        "video_extra": "{\"PktOffsetMap\":\"\",\"format\":\"mp4\",\"definition\":\"540p\",\"quality\":\"lower\",\"file_id\":\"d43d071f1a334dc1ab6768b157fbbae0\",\"applog_map\":{\"feature_id\":\"eb29b1b3aca69db49524c333df8caaf7\"},\"audio_channels\":\"2.0\",\"audio_sample_rate\":\"44100\",\"audio_metrics\":null,\"audio_score\":null}"
+      },
+      {
+        "FPS": 30,
+        "HDR_bit": "",
+        "HDR_type": "",
+        "bit_rate": 1174750,
+        "format": "mp4",
+        "gear_name": "1080_1_1",
+        "is_bytevc1": 1,
+        "is_h265": 1,
+        "play_addr": {
+          "data_size": 5881830,
+          "file_cs": "c:0-34650-0c4e|d:0-2940914-f4d0,2940915-5881829-0405|a:v0200fg10000d6rsa2vog65h0siq0rp0",
+          "file_hash": "f25fd01968aa427cb0d6050da3f12443",
+          "height": 1920,
+          "uri": "v0200fg10000d6rsa2vog65h0siq0rp0",
+          "url_key": "v0200fg10000d6rsa2vog65h0siq0rp0_bytevc1_1080p_1174750",
+          "url_list": [
+            "https://v26-web.douyinvod.com/99281729f92486e36e30d7019df61b71/69dde5ba/video/tos/cn/tos-cn-ve-15/oIMAQkFDNkCL93OvAgDAIUti9DpgfB9AL8EtfB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1147&bt=1147&cs=2&ds=4&eid=45312&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=aDRpNTRmPGQ1Zzw4OTU3PEBpM3V0dms5cjV2OTMzNGkzM0AwMi9jLS9fXjMxMy8xL2JgYSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100w_100B_100x_100z_100o&dy_q=1776139106&feature_id=1cf0fea1492a6db1bc2335fccc892fcd&l=202604141158263944055BE351B62C1AE3",
+            "https://v11-weba.douyinvod.com/7956e8563b2a5638f8bfc0bbf30aa00a/69dde5ba/video/tos/cn/tos-cn-ve-15/oIMAQkFDNkCL93OvAgDAIUti9DpgfB9AL8EtfB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1147&bt=1147&cs=2&ds=4&eid=45312&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=aDRpNTRmPGQ1Zzw4OTU3PEBpM3V0dms5cjV2OTMzNGkzM0AwMi9jLS9fXjMxMy8xL2JgYSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100o_100w_100B_100x_100z&dy_q=1776139106&feature_id=1cf0fea1492a6db1bc2335fccc892fcd&l=202604141158263944055BE351B62C1AE3",
+            "https://www.douyin.com/aweme/v1/play/?video_id=v0200fg10000d6rsa2vog65h0siq0rp0&line=0&file_id=c9e4224625694d62aab92c01f22f513e&sign=f25fd01968aa427cb0d6050da3f12443&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+          ],
+          "width": 1080
+        },
+        "quality_type": 3,
+        "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 186111}, {\\\"time\\\": 2, \\\"offset\\\": 269481}, {\\\"time\\\": 3, \\\"offset\\\": 389292}, {\\\"time\\\": 4, \\\"offset\\\": 519132}, {\\\"time\\\": 5, \\\"offset\\\": 609060}, {\\\"time\\\": 10, \\\"offset\\\": 1221289}]\",\"format\":\"mp4\",\"definition\":\"1080p\",\"quality\":\"normal\",\"file_id\":\"c9e4224625694d62aab92c01f22f513e\",\"v_gear_id\":\"aweme/high_value_group\",\"u_vmaf\":92.8621,\"applog_map\":{\"feature_id\":\"1cf0fea1492a6db1bc2335fccc892fcd\"},\"sr_sharpness_strength\":8,\"mvmaf\":\"{\\\"mvmaf_sr_v1080\\\":97.667,\\\"mvmaf_sr_v960\\\":98.06,\\\"mvmaf_sr_v864\\\":98.575,\\\"mvmaf_sr_v720\\\":99.156,\\\"mvmaf_ori_v1080\\\":92.383,\\\"mvmaf_ori_v960\\\":93.552,\\\"mvmaf_ori_v864\\\":94.776,\\\"mvmaf_ori_v720\\\":96.058}\",\"ufq\":\"{\\\"enh\\\":88.663,\\\"playback\\\":{\\\"ori\\\":85.046,\\\"srv1\\\":87.821},\\\"src\\\":77.594,\\\"trans\\\":85.046,\\\"v2.0\\\":{\\\"enh\\\":88.663,\\\"playback\\\":{\\\"ori\\\":85.046,\\\"srv1\\\":90.33},\\\"src\\\":77.594,\\\"trans\\\":85.046,\\\"version\\\":\\\"v2.0\\\"},\\\"version\\\":\\\"v1.2_v2.0\\\"}\",\"audio_channels\":\"2.0\",\"audio_sample_rate\":\"44100\",\"audio_metrics\":null,\"audio_score\":null}"
+      },
+      {
+        "FPS": 30,
+        "HDR_bit": "",
+        "HDR_type": "",
+        "bit_rate": 1099518,
+        "format": "mp4",
+        "gear_name": "720_1_1",
+        "is_bytevc1": 1,
+        "is_h265": 1,
+        "play_addr": {
+          "data_size": 5505150,
+          "file_cs": "c:0-34651-4c6e|d:0-2752574-ffde,2752575-5505149-496f|a:v0200fg10000d6rsa2vog65h0siq0rp0",
+          "file_hash": "da189489cb935a9380260cdc25dd4728",
+          "height": 1280,
+          "uri": "v0200fg10000d6rsa2vog65h0siq0rp0",
+          "url_key": "v0200fg10000d6rsa2vog65h0siq0rp0_bytevc1_720p_1099518",
+          "url_list": [
+            "https://v26-web.douyinvod.com/354668b30e4bef8e293a25f061365006/69dde5ba/video/tos/cn/tos-cn-ve-15/oYE9tSIviFRkgvDABgfkFDACgUQ3RKuLA8tpeA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1073&bt=1073&cs=2&ds=3&eid=45312&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=OjMzOWdnODtpZjM2OjkzOkBpM3V0dms5cjV2OTMzNGkzM0BfX2MuYmBhXjQxYjMzMTM1YSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100w_100B_100x_100z_100o&dy_q=1776139106&feature_id=587fba1741e466158b65587feafee978&l=202604141158263944055BE351B62C1AE3",
+            "https://v11-weba.douyinvod.com/70e689c92cfda047e66d13cd89eb274b/69dde5ba/video/tos/cn/tos-cn-ve-15/oYE9tSIviFRkgvDABgfkFDACgUQ3RKuLA8tpeA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1073&bt=1073&cs=2&ds=3&eid=45312&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=OjMzOWdnODtpZjM2OjkzOkBpM3V0dms5cjV2OTMzNGkzM0BfX2MuYmBhXjQxYjMzMTM1YSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100z_100o_100w_100B_100x&dy_q=1776139106&feature_id=587fba1741e466158b65587feafee978&l=202604141158263944055BE351B62C1AE3",
+            "https://www.douyin.com/aweme/v1/play/?video_id=v0200fg10000d6rsa2vog65h0siq0rp0&line=0&file_id=8760466763e04c7fa8d5cded16f0b0b7&sign=da189489cb935a9380260cdc25dd4728&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+          ],
+          "width": 720
+        },
+        "quality_type": 11,
+        "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 183485}, {\\\"time\\\": 2, \\\"offset\\\": 265652}, {\\\"time\\\": 3, \\\"offset\\\": 381513}, {\\\"time\\\": 4, \\\"offset\\\": 509763}, {\\\"time\\\": 5, \\\"offset\\\": 597989}, {\\\"time\\\": 10, \\\"offset\\\": 1158532}]\",\"format\":\"mp4\",\"definition\":\"720p\",\"quality\":\"normal\",\"file_id\":\"8760466763e04c7fa8d5cded16f0b0b7\",\"v_gear_id\":\"aweme/high_value_group\",\"u_vmaf\":96.4756,\"applog_map\":{\"feature_id\":\"587fba1741e466158b65587feafee978\"},\"sr_sharpness_strength\":8,\"mvmaf\":\"{\\\"mvmaf_sr_v1080\\\":99.387,\\\"mvmaf_sr_v960\\\":99.906,\\\"mvmaf_sr_v864\\\":99.854,\\\"mvmaf_sr_v720\\\":99.864,\\\"mvmaf_ori_v1080\\\":90.459,\\\"mvmaf_ori_v960\\\":92.809,\\\"mvmaf_ori_v864\\\":94.144,\\\"mvmaf_ori_v720\\\":96.488}\",\"ufq\":\"{\\\"enh\\\":88.663,\\\"playback\\\":{\\\"ori\\\":83.122,\\\"srv1\\\":88.165},\\\"src\\\":77.594,\\\"trans\\\":83.122,\\\"v2.0\\\":{\\\"enh\\\":88.663,\\\"playback\\\":{\\\"ori\\\":83.122,\\\"srv1\\\":90.645},\\\"src\\\":77.594,\\\"trans\\\":83.122,\\\"version\\\":\\\"v2.0\\\"},\\\"version\\\":\\\"v1.2_v2.0\\\"}\",\"audio_channels\":\"2.0\",\"audio_sample_rate\":\"44100\",\"audio_metrics\":null,\"audio_score\":null}"
+      },
+      {
+        "FPS": 30,
+        "HDR_bit": "",
+        "HDR_type": "",
+        "bit_rate": 986385,
+        "format": "mp4",
+        "gear_name": "adapt_low_540_0",
+        "is_bytevc1": 0,
+        "is_h265": 0,
+        "play_addr": {
+          "data_size": 4938709,
+          "file_cs": "c:0-34358-39b3|d:0-2469353-42af,2469354-4938708-9453|a:v0200fg10000d6rsa2vog65h0siq0rp0",
+          "file_hash": "a81aae449aca5f0905a063eae8f84596",
+          "height": 1024,
+          "uri": "v0200fg10000d6rsa2vog65h0siq0rp0",
+          "url_key": "v0200fg10000d6rsa2vog65h0siq0rp0_h264_540p_986385",
+          "url_list": [
+            "https://v26-web.douyinvod.com/d2b4e78ef073cc41513498796eea7f85/69dde5ba/video/tos/cn/tos-cn-ve-15/o0sFKxQyIibWO1EAeLpA4BBBtE1yCgtfgABia9/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=963&bt=963&cs=0&ds=6&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=12&rc=PDozaTw0NjtpZjY2Nmk8PEBpM3V0dms5cjV2OTMzNGkzM0AzYDVeMjIwNTMxL2FjLTYxYSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100x_100z_100o_100w_100B&dy_q=1776139106&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202604141158263944055BE351B62C1AE3",
+            "https://v11-weba.douyinvod.com/eda32c30d66656108e8c5f2f82e38ee8/69dde5ba/video/tos/cn/tos-cn-ve-15/o0sFKxQyIibWO1EAeLpA4BBBtE1yCgtfgABia9/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=963&bt=963&cs=0&ds=6&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=12&rc=PDozaTw0NjtpZjY2Nmk8PEBpM3V0dms5cjV2OTMzNGkzM0AzYDVeMjIwNTMxL2FjLTYxYSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100w_100B_100x_100z_100o&dy_q=1776139106&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202604141158263944055BE351B62C1AE3",
+            "https://www.douyin.com/aweme/v1/play/?video_id=v0200fg10000d6rsa2vog65h0siq0rp0&line=0&file_id=49990ff3d3234c6f88335159af80c769&sign=a81aae449aca5f0905a063eae8f84596&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+          ],
+          "width": 576
+        },
+        "quality_type": 291,
+        "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 150861}, {\\\"time\\\": 2, \\\"offset\\\": 255393}, {\\\"time\\\": 3, \\\"offset\\\": 372162}, {\\\"time\\\": 4, \\\"offset\\\": 489184}, {\\\"time\\\": 5, \\\"offset\\\": 574084}, {\\\"time\\\": 10, \\\"offset\\\": 1100946}]\",\"format\":\"mp4\",\"definition\":\"540p\",\"quality\":\"adapt_low\",\"file_id\":\"49990ff3d3234c6f88335159af80c769\",\"applog_map\":{\"feature_id\":\"37f92ebd2877ae8e7eba995d406c5150\"},\"audio_channels\":\"2.0\",\"audio_sample_rate\":\"44100\",\"audio_metrics\":null,\"audio_score\":null}"
+      },
+      {
+        "FPS": 30,
+        "HDR_bit": "",
+        "HDR_type": "",
+        "bit_rate": 777765,
+        "format": "mp4",
+        "gear_name": "720_2_1",
+        "is_bytevc1": 1,
+        "is_h265": 1,
+        "play_addr": {
+          "data_size": 3894174,
+          "file_cs": "c:0-34661-d0dd|d:0-1947086-c63a,1947087-3894173-7d1e|a:v0200fg10000d6rsa2vog65h0siq0rp0",
+          "file_hash": "429573566d97fd5c73d09649641b712a",
+          "height": 1280,
+          "uri": "v0200fg10000d6rsa2vog65h0siq0rp0",
+          "url_key": "v0200fg10000d6rsa2vog65h0siq0rp0_bytevc1_720p_777765",
+          "url_list": [
+            "https://v26-web.douyinvod.com/bdedd660f1d3d8fee4cd1ae48c641d10/69dde5ba/video/tos/cn/tos-cn-ve-15/ogELtH9AQAAffIVvgpbgkkDACBFU36tD8EdLGi/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=759&bt=759&cs=2&ds=3&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=OjVmNDdkaWZpZ2Y6O2dlaUBpM3V0dms5cjV2OTMzNGkzM0AvNjMzNDU0NjQxMjYuNV41YSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100w_100B_100x_100z_100o&dy_q=1776139106&feature_id=9cef239481d93d6aebac947e577fbb10&l=202604141158263944055BE351B62C1AE3",
+            "https://v11-weba.douyinvod.com/348eba5c8c67775ead4301acfb9cbea6/69dde5ba/video/tos/cn/tos-cn-ve-15/ogELtH9AQAAffIVvgpbgkkDACBFU36tD8EdLGi/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=759&bt=759&cs=2&ds=3&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=OjVmNDdkaWZpZ2Y6O2dlaUBpM3V0dms5cjV2OTMzNGkzM0AvNjMzNDU0NjQxMjYuNV41YSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100w_100B_100x_100z_100o&dy_q=1776139106&feature_id=9cef239481d93d6aebac947e577fbb10&l=202604141158263944055BE351B62C1AE3",
+            "https://www.douyin.com/aweme/v1/play/?video_id=v0200fg10000d6rsa2vog65h0siq0rp0&line=0&file_id=8fab8d18975c4d7f9c7f8a74616c9227&sign=429573566d97fd5c73d09649641b712a&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+          ],
+          "width": 720
+        },
+        "quality_type": 12,
+        "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 126358}, {\\\"time\\\": 2, \\\"offset\\\": 201210}, {\\\"time\\\": 3, \\\"offset\\\": 282921}, {\\\"time\\\": 4, \\\"offset\\\": 373873}, {\\\"time\\\": 5, \\\"offset\\\": 435508}, {\\\"time\\\": 10, \\\"offset\\\": 851190}]\",\"format\":\"mp4\",\"definition\":\"720p\",\"quality\":\"normal\",\"file_id\":\"8fab8d18975c4d7f9c7f8a74616c9227\",\"v_gear_id\":\"aweme/high_value_group\",\"u_vmaf\":92.5386,\"applog_map\":{\"feature_id\":\"9cef239481d93d6aebac947e577fbb10\"},\"sr_sharpness_strength\":8,\"mvmaf\":\"{\\\"mvmaf_sr_v1080\\\":94.891,\\\"mvmaf_sr_v960\\\":95.973,\\\"mvmaf_sr_v864\\\":96.847,\\\"mvmaf_sr_v720\\\":97.735,\\\"mvmaf_ori_v1080\\\":84.703,\\\"mvmaf_ori_v960\\\":87.655,\\\"mvmaf_ori_v864\\\":89.346,\\\"mvmaf_ori_v720\\\":92.56}\",\"ufq\":\"{\\\"enh\\\":88.663,\\\"playback\\\":{\\\"ori\\\":77.44,\\\"srv1\\\":87.179},\\\"src\\\":77.594,\\\"trans\\\":77.44,\\\"v2.0\\\":{\\\"enh\\\":88.663,\\\"playback\\\":{\\\"ori\\\":77.44,\\\"srv1\\\":85.493},\\\"src\\\":77.594,\\\"trans\\\":77.44,\\\"version\\\":\\\"v2.0\\\"},\\\"version\\\":\\\"v1.2_v2.0\\\"}\",\"audio_channels\":\"2.0\",\"audio_sample_rate\":\"44100\",\"audio_metrics\":null,\"audio_score\":null}"
+      },
+      {
+        "FPS": 30,
+        "HDR_bit": "",
+        "HDR_type": "",
+        "bit_rate": 670478,
+        "format": "mp4",
+        "gear_name": "540_2_1",
+        "is_bytevc1": 1,
+        "is_h265": 1,
+        "play_addr": {
+          "data_size": 3357004,
+          "file_cs": "c:0-34651-c6cf|d:0-1678501-b956,1678502-3357003-73f5|a:v0200fg10000d6rsa2vog65h0siq0rp0",
+          "file_hash": "71a6d01b819ab43c35bdb0e21790d69d",
+          "height": 1024,
+          "uri": "v0200fg10000d6rsa2vog65h0siq0rp0",
+          "url_key": "v0200fg10000d6rsa2vog65h0siq0rp0_bytevc1_540p_670478",
+          "url_list": [
+            "https://v26-web.douyinvod.com/9e9d6101dd08da1d8ac080cd028fee88/69dde5ba/video/tos/cn/tos-cn-ve-15/oUYtfADtk71AfF9tpD3LUgCAgQkvBk7IGZi8EA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=654&bt=654&cs=2&ds=6&eid=45312&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=OWVnODw7aTs7aTo4PGg5ZkBpM3V0dms5cjV2OTMzNGkzM0AwMF5iMTJhXjYxNV9jNi42YSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100w_100B_100x_100z_100o&dy_q=1776139106&feature_id=587fba1741e466158b65587feafee978&l=202604141158263944055BE351B62C1AE3",
+            "https://v11-weba.douyinvod.com/8993d793c8936cc856caf43dcc90f415/69dde5ba/video/tos/cn/tos-cn-ve-15/oUYtfADtk71AfF9tpD3LUgCAgQkvBk7IGZi8EA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=654&bt=654&cs=2&ds=6&eid=45312&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=OWVnODw7aTs7aTo4PGg5ZkBpM3V0dms5cjV2OTMzNGkzM0AwMF5iMTJhXjYxNV9jNi42YSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100w_100B_100x_100z_100o&dy_q=1776139106&feature_id=587fba1741e466158b65587feafee978&l=202604141158263944055BE351B62C1AE3",
+            "https://www.douyin.com/aweme/v1/play/?video_id=v0200fg10000d6rsa2vog65h0siq0rp0&line=0&file_id=9c169ef9b5874f98a8df5849e5ad3b36&sign=71a6d01b819ab43c35bdb0e21790d69d&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+          ],
+          "width": 576
+        },
+        "quality_type": 23,
+        "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 126789}, {\\\"time\\\": 2, \\\"offset\\\": 176777}, {\\\"time\\\": 3, \\\"offset\\\": 248729}, {\\\"time\\\": 4, \\\"offset\\\": 329058}, {\\\"time\\\": 5, \\\"offset\\\": 383327}, {\\\"time\\\": 10, \\\"offset\\\": 737812}]\",\"format\":\"mp4\",\"definition\":\"540p\",\"quality\":\"normal\",\"file_id\":\"9c169ef9b5874f98a8df5849e5ad3b36\",\"v_gear_id\":\"aweme/high_value_group\",\"u_vmaf\":93.5282,\"applog_map\":{\"feature_id\":\"587fba1741e466158b65587feafee978\"},\"sr_sharpness_strength\":8,\"mvmaf\":\"{\\\"mvmaf_sr_v1080\\\":92.658,\\\"mvmaf_sr_v960\\\":95.209,\\\"mvmaf_sr_v864\\\":96.354,\\\"mvmaf_sr_v720\\\":98.139,\\\"mvmaf_ori_v1080\\\":81.451,\\\"mvmaf_ori_v960\\\":84.62,\\\"mvmaf_ori_v864\\\":86.573,\\\"mvmaf_ori_v720\\\":90.233}\",\"ufq\":\"{\\\"enh\\\":88.663,\\\"playback\\\":{\\\"ori\\\":75.001,\\\"srv1\\\":84.946},\\\"src\\\":77.594,\\\"trans\\\":75.001,\\\"v2.0\\\":{\\\"enh\\\":88.663,\\\"playback\\\":{\\\"ori\\\":75.001,\\\"srv1\\\":83.437},\\\"src\\\":77.594,\\\"trans\\\":75.001,\\\"version\\\":\\\"v2.0\\\"},\\\"version\\\":\\\"v1.2_v2.0\\\"}\",\"audio_channels\":\"2.0\",\"audio_sample_rate\":\"44100\",\"audio_metrics\":null,\"audio_score\":null}"
+      },
+      {
+        "FPS": 30,
+        "HDR_bit": "",
+        "HDR_type": "",
+        "bit_rate": 466556,
+        "format": "mp4",
+        "gear_name": "540_3_1",
+        "is_bytevc1": 1,
+        "is_h265": 1,
+        "play_addr": {
+          "data_size": 2335989,
+          "file_cs": "c:0-34651-3144|d:0-1167993-40c5,1167994-2335988-e64f|a:v0200fg10000d6rsa2vog65h0siq0rp0",
+          "file_hash": "b48f20aa6af0737da8e32130d9a2788e",
+          "height": 960,
+          "uri": "v0200fg10000d6rsa2vog65h0siq0rp0",
+          "url_key": "v0200fg10000d6rsa2vog65h0siq0rp0_bytevc1_540p_466556",
+          "url_list": [
+            "https://v26-web.douyinvod.com/02cdf09845c467cc2202ccde280929b7/69dde5ba/video/tos/cn/tos-cn-ve-15/o0NAUaD8FE3Ltev4d9VkABAADitQICgfgp8kRE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=455&bt=455&cs=2&ds=6&eid=45312&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=OTc4Z2hmN2dpaWg2N2Y5NUBpM3V0dms5cjV2OTMzNGkzM0AtMmE2X2AwNmMxNGItLjEwYSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100o_100w_100B_100x_100z&dy_q=1776139106&feature_id=058943ce86888a4fa9435ee4a24d18e8&l=202604141158263944055BE351B62C1AE3",
+            "https://v11-weba.douyinvod.com/d651313c193592077545cf63b76a725e/69dde5ba/video/tos/cn/tos-cn-ve-15/o0NAUaD8FE3Ltev4d9VkABAADitQICgfgp8kRE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=455&bt=455&cs=2&ds=6&eid=45312&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=OTc4Z2hmN2dpaWg2N2Y5NUBpM3V0dms5cjV2OTMzNGkzM0AtMmE2X2AwNmMxNGItLjEwYSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100o_100w_100B_100x_100z&dy_q=1776139106&feature_id=058943ce86888a4fa9435ee4a24d18e8&l=202604141158263944055BE351B62C1AE3",
+            "https://www.douyin.com/aweme/v1/play/?video_id=v0200fg10000d6rsa2vog65h0siq0rp0&line=0&file_id=32461c04e37e4fff9d34ccbe9dd55406&sign=b48f20aa6af0737da8e32130d9a2788e&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+          ],
+          "width": 540
+        },
+        "quality_type": 24,
+        "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 101402}, {\\\"time\\\": 2, \\\"offset\\\": 137139}, {\\\"time\\\": 3, \\\"offset\\\": 187540}, {\\\"time\\\": 4, \\\"offset\\\": 244600}, {\\\"time\\\": 5, \\\"offset\\\": 281666}, {\\\"time\\\": 10, \\\"offset\\\": 532506}]\",\"format\":\"mp4\",\"definition\":\"540p\",\"quality\":\"normal\",\"file_id\":\"32461c04e37e4fff9d34ccbe9dd55406\",\"v_gear_id\":\"aweme/high_value_group\",\"u_vmaf\":89.2911,\"applog_map\":{\"feature_id\":\"058943ce86888a4fa9435ee4a24d18e8\"},\"sr_sharpness_strength\":8,\"mvmaf\":\"{\\\"mvmaf_sr_v1080\\\":87.122,\\\"mvmaf_sr_v960\\\":89.732,\\\"mvmaf_sr_v864\\\":91.788,\\\"mvmaf_sr_v720\\\":93.808,\\\"mvmaf_ori_v1080\\\":75.992,\\\"mvmaf_ori_v960\\\":79.318,\\\"mvmaf_ori_v864\\\":81.669,\\\"mvmaf_ori_v720\\\":85.362}\",\"ufq\":\"{\\\"enh\\\":88.663,\\\"playback\\\":{\\\"ori\\\":70.907,\\\"srv1\\\":79.41},\\\"src\\\":77.594,\\\"trans\\\":70.907,\\\"v2.0\\\":{\\\"enh\\\":88.663,\\\"playback\\\":{\\\"ori\\\":70.907,\\\"srv1\\\":79.315},\\\"src\\\":77.594,\\\"trans\\\":70.907,\\\"version\\\":\\\"v2.0\\\"},\\\"version\\\":\\\"v1.2_v2.0\\\"}\",\"audio_channels\":\"2.0\",\"audio_sample_rate\":\"44100\",\"audio_metrics\":null,\"audio_score\":null}"
+      },
+      {
+        "FPS": 30,
+        "HDR_bit": "",
+        "HDR_type": "",
+        "bit_rate": 346333,
+        "format": "mp4",
+        "gear_name": "540_4_1",
+        "is_bytevc1": 1,
+        "is_h265": 1,
+        "play_addr": {
+          "data_size": 1734047,
+          "file_cs": "c:0-34651-fd63|d:0-867022-a9c0,867023-1734046-f7ed|a:v0200fg10000d6rsa2vog65h0siq0rp0",
+          "file_hash": "db116f52fb120ae388d6fb595702f7bd",
+          "height": 960,
+          "uri": "v0200fg10000d6rsa2vog65h0siq0rp0",
+          "url_key": "v0200fg10000d6rsa2vog65h0siq0rp0_bytevc1_540p_346333",
+          "url_list": [
+            "https://v26-web.douyinvod.com/de7056b9a53b3572ebc14d0d71d094a4/69dde5ba/video/tos/cn/tos-cn-ve-15/oUvATUpIvk3DvBt8gLCK8fENFAA9tgtifkADDQ/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=338&bt=338&cs=2&ds=6&eid=45312&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=MzlmZDk8aTw3OGg4ZjxmaUBpM3V0dms5cjV2OTMzNGkzM0AtMjY0NDIwXjYxMi40Ni00YSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100w_100B_100x_100z_100o&dy_q=1776139106&feature_id=058943ce86888a4fa9435ee4a24d18e8&l=202604141158263944055BE351B62C1AE3",
+            "https://v11-weba.douyinvod.com/e499e5c2754c9dd203d42366eba8ad3c/69dde5ba/video/tos/cn/tos-cn-ve-15/oUvATUpIvk3DvBt8gLCK8fENFAA9tgtifkADDQ/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=338&bt=338&cs=2&ds=6&eid=45312&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=MzlmZDk8aTw3OGg4ZjxmaUBpM3V0dms5cjV2OTMzNGkzM0AtMjY0NDIwXjYxMi40Ni00YSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100x_100z_100o_100w_100B&dy_q=1776139106&feature_id=058943ce86888a4fa9435ee4a24d18e8&l=202604141158263944055BE351B62C1AE3",
+            "https://www.douyin.com/aweme/v1/play/?video_id=v0200fg10000d6rsa2vog65h0siq0rp0&line=0&file_id=7f0c997c155e4594a93f59767a9c5600&sign=db116f52fb120ae388d6fb595702f7bd&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+          ],
+          "width": 540
+        },
+        "quality_type": 25,
+        "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 87213}, {\\\"time\\\": 2, \\\"offset\\\": 114534}, {\\\"time\\\": 3, \\\"offset\\\": 152264}, {\\\"time\\\": 4, \\\"offset\\\": 195101}, {\\\"time\\\": 5, \\\"offset\\\": 222539}, {\\\"time\\\": 10, \\\"offset\\\": 413128}]\",\"format\":\"mp4\",\"definition\":\"540p\",\"quality\":\"normal\",\"file_id\":\"7f0c997c155e4594a93f59767a9c5600\",\"v_gear_id\":\"aweme/high_value_group\",\"u_vmaf\":84.2223,\"applog_map\":{\"feature_id\":\"058943ce86888a4fa9435ee4a24d18e8\"},\"sr_sharpness_strength\":8,\"mvmaf\":\"{\\\"mvmaf_sr_v1080\\\":81.719,\\\"mvmaf_sr_v960\\\":83.239,\\\"mvmaf_sr_v864\\\":86.299,\\\"mvmaf_sr_v720\\\":88.688,\\\"mvmaf_ori_v1080\\\":69.744,\\\"mvmaf_ori_v960\\\":73.145,\\\"mvmaf_ori_v864\\\":75.743,\\\"mvmaf_ori_v720\\\":79.48}\",\"ufq\":\"{\\\"enh\\\":88.663,\\\"playback\\\":{\\\"ori\\\":66.221,\\\"srv1\\\":74.827},\\\"src\\\":77.594,\\\"trans\\\":66.221,\\\"v2.0\\\":{\\\"enh\\\":88.663,\\\"playback\\\":{\\\"ori\\\":66.221,\\\"srv1\\\":74.92},\\\"src\\\":77.594,\\\"trans\\\":66.221,\\\"version\\\":\\\"v2.0\\\"},\\\"version\\\":\\\"v1.2_v2.0\\\"}\",\"audio_channels\":\"2.0\",\"audio_sample_rate\":\"44100\",\"audio_metrics\":null,\"audio_score\":null}"
+      }
+    ],
+    "bit_rate_audio": null,
+    "cdn_url_expired": 1776149946,
+    "cover": {
+      "height": 720,
+      "uri": "image-cut-tos-priv/7fe93fa7b4fbacc2116d4653ed876b8f",
+      "url_list": [
+        "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/7fe93fa7b4fbacc2116d4653ed876b8f~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2091495600&x-signature=9rRS1gskjdC6Z2ciGGT4FtkDur4%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202604141158263944055BE351B62C1AE3",
+        "https://p9-pc-sign.douyinpic.com/image-cut-tos-priv/7fe93fa7b4fbacc2116d4653ed876b8f~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2091495600&x-signature=Ag6XwUkfYnRL85ETKyXvEsvlLPo%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202604141158263944055BE351B62C1AE3"
+      ],
+      "width": 720
+    },
+    "cover_original_scale": {
+      "height": 640,
+      "uri": "tos-cn-i-0813/ogDbvXfaAyb8pFAA4NwCA4CaEtQAjIMg9FFAFe",
+      "url_list": [
+        "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/ogDbvXfaAyb8pFAA4NwCA4CaEtQAjIMg9FFAFe~tplv-dy-360p.jpeg?lk3s=138a59ce&x-expires=1777345200&x-signature=YjfYDKUMx3IILO00AnDRWV%2BYkGo%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=origin_cover&biz_tag=pcweb_cover&l=202604141158263944055BE351B62C1AE3",
+        "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813/ogDbvXfaAyb8pFAA4NwCA4CaEtQAjIMg9FFAFe~tplv-dy-360p.jpeg?lk3s=138a59ce&x-expires=1777345200&x-signature=f6ezvsKFa7FGJmtYBoMji%2B6AuQE%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=origin_cover&biz_tag=pcweb_cover&l=202604141158263944055BE351B62C1AE3"
+      ],
+      "width": 360
+    },
+    "download_addr": {
+      "data_size": 13037005,
+      "file_cs": "c:0-44585-3c92",
+      "height": 720,
+      "uri": "v0200fg10000d6rsa2vog65h0siq0rp0",
+      "url_list": [
+        "https://v26-web.douyinvod.com/0c5915018add169715e887e775b5b005/69dde5ba/video/tos/cn/tos-cn-ve-15/ocAgvFALUtDhDjYY9fkB8UAigCEpAd3I3petQk/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2364&bt=2364&cs=0&ds=3&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=NTs5NGRlOGZnZGQ5OTVnZEBpM3V0dms5cjV2OTMzNGkzM0AwYzJjLjIvNTUxMDIyMGNfYSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100w_100B_100x_100z_100o&dy_q=1776139106&feature_id=93c5283e1794c821af5e0ee1411bec9d&l=202604141158263944055BE351B62C1AE3",
+        "https://v11-weba.douyinvod.com/7f60b1bfff8eb471dab13c5e27c04311/69dde5ba/video/tos/cn/tos-cn-ve-15/ocAgvFALUtDhDjYY9fkB8UAigCEpAd3I3petQk/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2364&bt=2364&cs=0&ds=3&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=NTs5NGRlOGZnZGQ5OTVnZEBpM3V0dms5cjV2OTMzNGkzM0AwYzJjLjIvNTUxMDIyMGNfYSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100z_100o_100w_100B_100x&dy_q=1776139106&feature_id=93c5283e1794c821af5e0ee1411bec9d&l=202604141158263944055BE351B62C1AE3",
+        "https://www.douyin.com/aweme/v1/play/?video_id=v0200fg10000d6rsa2vog65h0siq0rp0&line=0&ratio=540p&watermark=1&media_type=4&vr_type=0&improve_bitrate=0&biz_sign=NRPI1lC4AlkgB1YZ_o3Jx_AfESRKvePEcuaVtM01JmuwTcZpAclCmdtH4KSE9VaaOzLa7CA0Ou-V1V2BgVgUfNUa7UnMDGbNHaUZIZuaRMUGyO7s5wbVW7et0I2xs1hA&logo_name=aweme_search_suffix&source=PackSourceEnum_AWEME_DETAIL"
+      ],
+      "width": 720
+    },
+    "download_suffix_logo_addr": {
+      "data_size": 13037005,
+      "file_cs": "c:0-44585-3c92",
+      "height": 720,
+      "uri": "v0200fg10000d6rsa2vog65h0siq0rp0",
+      "url_list": [
+        "https://v26-web.douyinvod.com/0c5915018add169715e887e775b5b005/69dde5ba/video/tos/cn/tos-cn-ve-15/ocAgvFALUtDhDjYY9fkB8UAigCEpAd3I3petQk/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2364&bt=2364&cs=0&ds=3&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=NTs5NGRlOGZnZGQ5OTVnZEBpM3V0dms5cjV2OTMzNGkzM0AwYzJjLjIvNTUxMDIyMGNfYSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100w_100B_100x_100z_100o&dy_q=1776139106&feature_id=93c5283e1794c821af5e0ee1411bec9d&l=202604141158263944055BE351B62C1AE3",
+        "https://v11-weba.douyinvod.com/7f60b1bfff8eb471dab13c5e27c04311/69dde5ba/video/tos/cn/tos-cn-ve-15/ocAgvFALUtDhDjYY9fkB8UAigCEpAd3I3petQk/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2364&bt=2364&cs=0&ds=3&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=NTs5NGRlOGZnZGQ5OTVnZEBpM3V0dms5cjV2OTMzNGkzM0AwYzJjLjIvNTUxMDIyMGNfYSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100z_100o_100w_100B_100x&dy_q=1776139106&feature_id=93c5283e1794c821af5e0ee1411bec9d&l=202604141158263944055BE351B62C1AE3",
+        "https://www.douyin.com/aweme/v1/play/?video_id=v0200fg10000d6rsa2vog65h0siq0rp0&line=0&ratio=540p&watermark=1&media_type=4&vr_type=0&improve_bitrate=0&biz_sign=NRPI1lC4AlkgB1YZ_o3Jx_AfESRKvePEcuaVtM01JmuwTcZpAclCmdtH4KSE9VaaOzLa7CA0Ou-V1V2BgVgUfNUa7UnMDGbNHaUZIZuaRMUGyO7s5wbVW7et0I2xs1hA&logo_name=aweme_search_suffix&source=PackSourceEnum_AWEME_DETAIL"
+      ],
+      "width": 720
+    },
+    "duration": 40055,
+    "dynamic_cover": {
+      "height": 720,
+      "uri": "tos-cn-i-0813/ogDbvXfaAyb8pFAA4NwCA4CaEtQAjIMg9FFAFe",
+      "url_list": [
+        "https://p3-pc-sign.douyinpic.com/obj/tos-cn-i-0813/ogDbvXfaAyb8pFAA4NwCA4CaEtQAjIMg9FFAFe?lk3s=138a59ce&x-expires=1777345200&x-signature=X7R6TqUss5AI%2BPQsstfUoDfgZNI%3D&from=327834062_large&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=dynamic_cover&biz_tag=pcweb_cover&l=202604141158263944055BE351B62C1AE3",
+        "https://p9-pc-sign.douyinpic.com/obj/tos-cn-i-0813/ogDbvXfaAyb8pFAA4NwCA4CaEtQAjIMg9FFAFe?lk3s=138a59ce&x-expires=1777345200&x-signature=IgddAN%2BtI1UGxXQqg9p2hGxXhI0%3D&from=327834062_large&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=dynamic_cover&biz_tag=pcweb_cover&l=202604141158263944055BE351B62C1AE3"
+      ],
+      "width": 720
+    },
+    "format": "mp4",
+    "gaussian_cover": {
+      "height": 720,
+      "uri": "tos-cn-p-0015/ok2feiKJArg94BxbIyxAFBEWm0iAtpDCgAB3Iy",
+      "url_list": [
+        "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/ok2feiKJArg94BxbIyxAFBEWm0iAtpDCgAB3Iy~tplv-tsj2vxp0zn-gaosi:40.jpeg?lk3s=138a59ce&x-expires=1807671600&x-signature=viQQjix49e4HKDCgiO1YUCBwHXA%3D&from=327834062",
+        "https://p9-pc-sign.douyinpic.com/tos-cn-p-0015/ok2feiKJArg94BxbIyxAFBEWm0iAtpDCgAB3Iy~tplv-tsj2vxp0zn-gaosi:40.jpeg?lk3s=138a59ce&x-expires=1807671600&x-signature=4HhXWPhJqxXM%2FcW1QVcjWCp2upE%3D&from=327834062"
+      ],
+      "width": 720
+    },
+    "has_download_suffix_logo_addr": true,
+    "has_watermark": true,
+    "height": 1920,
+    "is_h265": 0,
+    "is_source_HDR": 0,
+    "meta": "{\"bright_ratio_mean\":\"0.0988\",\"brightness_mean\":\"98.6843\",\"diff_overexposure_ratio\":\"0.0501\",\"enable_manual_ladder\":\"1\",\"format\":\"mp4\",\"gear_vqm\":\"{\\\"1080p_720p\\\":0,\\\"720p_540p\\\":2}\",\"hrids\":\"260309002\",\"is_spatial_video\":\"0\",\"isad\":\"0\",\"loudness\":\"-9.9\",\"overexposure_ratio_mean\":\"0.0628\",\"peak\":\"1\",\"play_time_prob_dist\":\"[800,0.5895,4655.0176]\",\"qprf\":\"1.000\",\"sdgs\":\"[\\\"normal_1080_0\\\",\\\"normal_540_0\\\",\\\"normal_720_0\\\",\\\"low_720_0\\\",\\\"low_540_0\\\",\\\"lower_540_0\\\",\\\"1080_1_1\\\",\\\"720_1_1\\\",\\\"adapt_low_540_0\\\",\\\"720_2_1\\\",\\\"540_2_1\\\",\\\"540_3_1\\\",\\\"540_4_1\\\"]\",\"sr_potential\":\"{\\\"v1.0\\\":{\\\"score\\\":59.374}}\",\"sr_score\":\"1.000\",\"std_brightness\":\"15.4193\",\"strategy_tokens\":\"[\\\"online\\\"]\",\"title_info\":\"{\\\"avg_br_pc\\\":64,\\\"bottom_res_add\\\":[0.36,0.36,0.18,0.73,0.91,0.91,0.73,1.18,1.45,1.18,0.82,1,0.73,0.64,0.45],\\\"bullet_zone\\\":4.12,\\\"mean_br_l\\\":[60.97,62.53,62.78,62.3,61.7,62.93],\\\"pc60_br_l\\\":[55,54.78,55.71,54.19,56.52,63.38],\\\"progress_bar\\\":[33.65,46.11,80.54],\\\"ratio_br_l\\\":[51.77,50.8,50.85,48.95,47.83,49.73],\\\"ratio_br_l_thre220\\\":[0,0,0,0,0,0],\\\"ratio_edge_l\\\":[0.11,0.19,0.21,0.24,0.23,0.28],\\\"std_br_l\\\":[32.5,31.5,31.62,31.43,30.17,27.98],\\\"top_res_add\\\":[3,2.82,2.91,3.64,4.82,4.18,4],\\\"version\\\":\\\"v1.0\\\"}\",\"volume_info\":\"{\\\"MaximumShortTermLoudness\\\":-7.8,\\\"Version\\\":2,\\\"Loudness\\\":-9.9,\\\"LoudnessRangeStart\\\":-12.2,\\\"MaximumMomentaryLoudness\\\":-5.4,\\\"Metrics\\\":{\\\"Loudness\\\":{\\\"Integrated\\\":-9.903},\\\"Phase\\\":{\\\"RMSDownmixDiff\\\":-0.101},\\\"RMSStats\\\":{\\\"LTotal\\\":-12.633,\\\"Peak\\\":0.131,\\\"RTotal\\\":-12.604,\\\"LRDiff\\\":-0.029},\\\"Version\\\":\\\"1.4.2\\\"},\\\"Peak\\\":1,\\\"LoudnessRange\\\":4,\\\"LoudnessRangeEnd\\\":-8.2}\",\"vqs_origin\":\"63.84\"}",
+    "misc_download_addrs": "{\"suffix_scene\":{\"uri\":\"v0200fg10000d6rsa2vog65h0siq0rp0\",\"url_list\":[\"https://v26-web.douyinvod.com/78eea276be9bed09af174af647162ab6/69dde5ba/video/tos/cn/tos-cn-ve-15/os3DfDUQkYF8AtLfAgi8kCpqLy9AtAsjEItBgs/?a=6383\\u0026ch=26\\u0026cr=3\\u0026dr=0\\u0026lr=all\\u0026cd=0%7C0%7C0%7C3\\u0026cv=1\\u0026br=2376\\u0026bt=2376\\u0026cs=0\\u0026ds=3\\u0026ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6\\u0026mime_type=video_mp4\\u0026qs=0\\u0026rc=ZGc0aGlnOmk5Z2RkaWQ7ZkBpM3V0dms5cjV2OTMzNGkzM0A0NV9iMjQ2X14xNC5hNjIyYSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D\\u0026btag=c0000e00018000\\u0026cquery=100x_100z_100o_100w_100B\\u0026dy_q=1776139106\\u0026feature_id=93c5283e1794c821af5e0ee1411bec9d\\u0026l=202604141158263944055BE351B62C1AE3\",\"https://v11-weba.douyinvod.com/739e3e9ac4bf9e6fa286d83d9ae0f782/69dde5ba/video/tos/cn/tos-cn-ve-15/os3DfDUQkYF8AtLfAgi8kCpqLy9AtAsjEItBgs/?a=6383\\u0026ch=26\\u0026cr=3\\u0026dr=0\\u0026lr=all\\u0026cd=0%7C0%7C0%7C3\\u0026cv=1\\u0026br=2376\\u0026bt=2376\\u0026cs=0\\u0026ds=3\\u0026ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6\\u0026mime_type=video_mp4\\u0026qs=0\\u0026rc=ZGc0aGlnOmk5Z2RkaWQ7ZkBpM3V0dms5cjV2OTMzNGkzM0A0NV9iMjQ2X14xNC5hNjIyYSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D\\u0026btag=c0000e00018000\\u0026cquery=100w_100B_100x_100z_100o\\u0026dy_q=1776139106\\u0026feature_id=93c5283e1794c821af5e0ee1411bec9d\\u0026l=202604141158263944055BE351B62C1AE3\",\"https://www.douyin.com/aweme/v1/play/?video_id=v0200fg10000d6rsa2vog65h0siq0rp0\\u0026line=0\\u0026ratio=540p\\u0026watermark=1\\u0026media_type=4\\u0026vr_type=0\\u0026improve_bitrate=0\\u0026biz_sign=NRPI1lC4AlkgB1YZ_o3Jx_AfESRKvePEcuaVtM01JmuwTcZpAclCmdtH4KSE9VaaOzLa7CA0Ou-V1V2BgVgUfNUa7UnMDGbNHaUZIZuaRMUGyO7s5wbVW7et0I2xs1hA\\u0026logo_name=aweme_diversion_search\\u0026source=PackSourceEnum_AWEME_DETAIL\"],\"width\":720,\"height\":720,\"data_size\":13104057,\"file_cs\":\"c:0-44585-3c92\"}}",
+    "origin_cover": {
+      "height": 640,
+      "uri": "tos-cn-p-0015/ok2feiKJArg94BxbIyxAFBEWm0iAtpDCgAB3Iy",
+      "url_list": [
+        "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/ok2feiKJArg94BxbIyxAFBEWm0iAtpDCgAB3Iy~tplv-dy-360p.jpeg?lk3s=138a59ce&x-expires=1777345200&x-signature=DZYpFO%2Bw51ot2spqrfp67Yz9mR0%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=origin_cover&biz_tag=pcweb_cover&l=202604141158263944055BE351B62C1AE3",
+        "https://p9-pc-sign.douyinpic.com/tos-cn-p-0015/ok2feiKJArg94BxbIyxAFBEWm0iAtpDCgAB3Iy~tplv-dy-360p.jpeg?lk3s=138a59ce&x-expires=1777345200&x-signature=KNFEWGVTVoekzR2Gp5xiAmlABOE%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=origin_cover&biz_tag=pcweb_cover&l=202604141158263944055BE351B62C1AE3"
+      ],
+      "width": 360
+    },
+    "play_addr": {
+      "data_size": 11474385,
+      "file_cs": "c:0-34345-4cd7|d:0-5737191-7ac2,5737192-11474384-5c98|a:v0200fg10000d6rsa2vog65h0siq0rp0",
+      "file_hash": "5b0aefcfdf71cac2dbe6662709724348",
+      "height": 1920,
+      "uri": "v0200fg10000d6rsa2vog65h0siq0rp0",
+      "url_key": "v0200fg10000d6rsa2vog65h0siq0rp0_h264_1080p_2291725",
+      "url_list": [
+        "https://v26-web.douyinvod.com/7d6ea08aa9d71575d270ca9a0b687d98/69dde5ba/video/tos/cn/tos-cn-ve-15/okiKyKBptAUgAbFQixyeW98BCq3fERW8ABygIB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2238&bt=2238&cs=0&ds=4&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=Zjs7OWc8aWVnZGc5NWc3NkBpM3V0dms5cjV2OTMzNGkzM0AzMDMvMDM0NWIxNWIvL181YSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100B_100x_100z_100o_100w&dy_q=1776139106&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202604141158263944055BE351B62C1AE3",
+        "https://v11-weba.douyinvod.com/8363954decc09fda915351a586dd2dc7/69dde5ba/video/tos/cn/tos-cn-ve-15/okiKyKBptAUgAbFQixyeW98BCq3fERW8ABygIB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2238&bt=2238&cs=0&ds=4&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=Zjs7OWc8aWVnZGc5NWc3NkBpM3V0dms5cjV2OTMzNGkzM0AzMDMvMDM0NWIxNWIvL181YSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100w_100B_100x_100z_100o&dy_q=1776139106&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202604141158263944055BE351B62C1AE3",
+        "https://www.douyin.com/aweme/v1/play/?video_id=v0200fg10000d6rsa2vog65h0siq0rp0&line=0&file_id=83b42d22e68d4aed8b7f693d2668386c&sign=5b0aefcfdf71cac2dbe6662709724348&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+      ],
+      "width": 1080
+    },
+    "play_addr_265": {
+      "data_size": 5881830,
+      "file_cs": "c:0-34650-0c4e|d:0-2940914-f4d0,2940915-5881829-0405|a:v0200fg10000d6rsa2vog65h0siq0rp0",
+      "file_hash": "f25fd01968aa427cb0d6050da3f12443",
+      "height": 1920,
+      "uri": "v0200fg10000d6rsa2vog65h0siq0rp0",
+      "url_key": "v0200fg10000d6rsa2vog65h0siq0rp0_bytevc1_1080p_1174750",
+      "url_list": [
+        "https://v26-web.douyinvod.com/99281729f92486e36e30d7019df61b71/69dde5ba/video/tos/cn/tos-cn-ve-15/oIMAQkFDNkCL93OvAgDAIUti9DpgfB9AL8EtfB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1147&bt=1147&cs=2&ds=4&eid=45312&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=aDRpNTRmPGQ1Zzw4OTU3PEBpM3V0dms5cjV2OTMzNGkzM0AwMi9jLS9fXjMxMy8xL2JgYSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100w_100B_100x_100z_100o&dy_q=1776139106&feature_id=1cf0fea1492a6db1bc2335fccc892fcd&l=202604141158263944055BE351B62C1AE3",
+        "https://v11-weba.douyinvod.com/7956e8563b2a5638f8bfc0bbf30aa00a/69dde5ba/video/tos/cn/tos-cn-ve-15/oIMAQkFDNkCL93OvAgDAIUti9DpgfB9AL8EtfB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1147&bt=1147&cs=2&ds=4&eid=45312&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=aDRpNTRmPGQ1Zzw4OTU3PEBpM3V0dms5cjV2OTMzNGkzM0AwMi9jLS9fXjMxMy8xL2JgYSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100o_100w_100B_100x_100z&dy_q=1776139106&feature_id=1cf0fea1492a6db1bc2335fccc892fcd&l=202604141158263944055BE351B62C1AE3",
+        "https://www.douyin.com/aweme/v1/play/?video_id=v0200fg10000d6rsa2vog65h0siq0rp0&line=0&file_id=c9e4224625694d62aab92c01f22f513e&sign=f25fd01968aa427cb0d6050da3f12443&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+      ],
+      "width": 1080
+    },
+    "play_addr_h264": {
+      "data_size": 11474385,
+      "file_cs": "c:0-34345-4cd7|d:0-5737191-7ac2,5737192-11474384-5c98|a:v0200fg10000d6rsa2vog65h0siq0rp0",
+      "file_hash": "5b0aefcfdf71cac2dbe6662709724348",
+      "height": 1920,
+      "uri": "v0200fg10000d6rsa2vog65h0siq0rp0",
+      "url_key": "v0200fg10000d6rsa2vog65h0siq0rp0_h264_1080p_2291725",
+      "url_list": [
+        "https://v26-web.douyinvod.com/7d6ea08aa9d71575d270ca9a0b687d98/69dde5ba/video/tos/cn/tos-cn-ve-15/okiKyKBptAUgAbFQixyeW98BCq3fERW8ABygIB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2238&bt=2238&cs=0&ds=4&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=Zjs7OWc8aWVnZGc5NWc3NkBpM3V0dms5cjV2OTMzNGkzM0AzMDMvMDM0NWIxNWIvL181YSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100B_100x_100z_100o_100w&dy_q=1776139106&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202604141158263944055BE351B62C1AE3",
+        "https://v11-weba.douyinvod.com/8363954decc09fda915351a586dd2dc7/69dde5ba/video/tos/cn/tos-cn-ve-15/okiKyKBptAUgAbFQixyeW98BCq3fERW8ABygIB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2238&bt=2238&cs=0&ds=4&ft=pEaFx4hZffPdO.~SN1jNvAq-antLjrK3nTPnRkaWjTWGejVhWL6&mime_type=video_mp4&qs=0&rc=Zjs7OWc8aWVnZGc5NWc3NkBpM3V0dms5cjV2OTMzNGkzM0AzMDMvMDM0NWIxNWIvL181YSNtLWYtMmRzXm9hLS1kLS9zcw%3D%3D&btag=c0000e00018000&cquery=100w_100B_100x_100z_100o&dy_q=1776139106&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202604141158263944055BE351B62C1AE3",
+        "https://www.douyin.com/aweme/v1/play/?video_id=v0200fg10000d6rsa2vog65h0siq0rp0&line=0&file_id=83b42d22e68d4aed8b7f693d2668386c&sign=5b0aefcfdf71cac2dbe6662709724348&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+      ],
+      "width": 1080
+    },
+    "ratio": "1080p",
+    "video_model": "",
+    "width": 1080
+  },
+  "video_control": {
+    "allow_douplus": true,
+    "allow_download": false,
+    "allow_duet": true,
+    "allow_dynamic_wallpaper": false,
+    "allow_music": true,
+    "allow_react": true,
+    "allow_record": true,
+    "allow_share": true,
+    "allow_stitch": true,
+    "disable_record_reason": "",
+    "download_ignore_visibility": true,
+    "download_info": {
+      "fail_info": {
+        "code": 200021,
+        "msg": "作者已关闭下载功能",
+        "reason": "only_self"
+      },
+      "level": 1
+    },
+    "draft_progress_bar": 1,
+    "duet_ignore_visibility": true,
+    "duet_info": {
+      "level": 0
+    },
+    "prevent_download_type": 3,
+    "share_grayed": false,
+    "share_ignore_visibility": true,
+    "share_type": 0,
+    "show_progress_bar": 1,
+    "timer_info": {},
+    "timer_status": 1
+  },
+  "video_game_data_channel_config": {},
+  "video_labels": null,
+  "video_share_edit_status": 0,
+  "video_tag": [
+    {
+      "level": 1,
+      "tag_id": 2001,
+      "tag_name": "美食"
+    },
+    {
+      "level": 2,
+      "tag_id": 2001003,
+      "tag_name": "美食探店"
+    },
+    {
+      "level": 3,
+      "tag_id": 2001003003,
+      "tag_name": "店铺宣传"
+    }
+  ],
+  "video_text": [],
+  "visual_search_info": {
+    "is_ecom_img": false,
+    "is_high_accuracy_ecom": false,
+    "is_high_recall_ecom": false,
+    "is_show_img_entrance": false,
+    "visual_search_longpress": 1
+  },
+  "vtag_search": {
+    "vtag_delay_ts": 50055,
+    "vtag_enable": true
+  },
+  "xigua_base_info": {
+    "item_id": 0,
+    "star_altar_order_id": 0,
+    "star_altar_type": 0,
+    "status": 0
+  }
+}

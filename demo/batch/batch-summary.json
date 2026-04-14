@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "index": 1,
+      "url": "https://v.douyin.com/NrpDc1BC9U0",
+      "case_name": "01-v-douyin-com-nrpdc1bc9u0",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "index": 2,
+      "url": "https://v.douyin.com/MaR__1ME4aE",
+      "case_name": "02-v-douyin-com-mar-1me4ae",
+      "status": "error",
+      "error": "External downloader finished but no video file was found in demo\\batch\\02-v-douyin-com-mar-1me4ae\\downloads"
+    },
+    {
+      "index": 3,
+      "url": "https://v.douyin.com/6OyoWaH2rSw",
+      "case_name": "03-v-douyin-com-6oyowah2rsw",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "index": 4,
+      "url": "https://v.douyin.com/TcodZqrENV4",
+      "case_name": "04-v-douyin-com-tcodzqrenv4",
+      "status": "error",
+      "error": "External downloader finished but no video file was found in demo\\batch\\04-v-douyin-com-tcodzqrenv4\\downloads"
+    }
+  ]
+}
